@@ -88,6 +88,11 @@ After a successful VPS deploy, the deploy workflow removes local API images for 
 tags, keeping the deployed tag and the two newest earlier tags for rollback. Older tags can
 still be pulled from GHCR.
 
+Post-deploy test reports are published to the `gh-pages` branch (reports.aaidle.com) even
+when tests fail, keeping the seven newest releases by version. Each release's visual screenshots
+are published as `visual/baselines/`, which the next release's visual regression job compares
+against.
+
 ### Production security headers
 
 The API adds baseline security headers to every response. The static SPA is served by the

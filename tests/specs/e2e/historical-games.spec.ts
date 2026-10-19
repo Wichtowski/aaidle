@@ -32,7 +32,6 @@ test("history arrows keep the category's own route segment", async ({ page }) =>
   await mockGames(page);
   // Object Detection is the category whose route segment differs from its key
   await page.goto("/classic/od");
-  await page.getByRole("button", { name: "Got it", exact: true }).click();
   await page.getByRole("link", { name: "Previous daily game" }).click();
   await expect(page).toHaveURL(/\/classic\/od\/20260929$/);
   await page.reload();

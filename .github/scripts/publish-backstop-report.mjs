@@ -1,5 +1,5 @@
-import { access, cp, mkdir, readFile, writeFile } from "node:fs/promises";
-import { resolve } from "node:path";
+import { access, cp, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
+import { basename, resolve } from "node:path";
 
 export async function publishBackstopReport(sourceDirectory, destinationDirectory) {
   const source = resolve(sourceDirectory);
@@ -37,4 +37,16 @@ export async function publishBackstopReport(sourceDirectory, destinationDirector
     throw new Error("Backstop report did not reference any test bitmaps.");
   }
   await Promise.all(testBitmapPaths.map((path) => access(resolve(destination, path))));
+
+  // This release's screenshots are what is deployed, so they become the next release's baseline
+  const baselines = resolve(destination, "baselines");
+  await mkdir(baselines, { recursive: true });
+  await Promise.all(
+    testBitmapPaths
+      .filter((path) => !basename(path).startsWith("failed_diff_"))
+      .map((path) => cp(resolve(destination, path), resolve(baselines, basename(path)))),
+  );
+  if ((await readdir(baselines)).length === 0) {
+    throw new Error("Backstop report did not produce any baseline bitmaps.");
+  }
 }

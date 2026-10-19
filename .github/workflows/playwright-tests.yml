@@ -398,12 +398,12 @@ jobs:
         run: |
           git clone --depth 1 --branch gh-pages "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .visual-pages
           previous_release=$(find .visual-pages -mindepth 1 -maxdepth 1 -type d -name 'v*' | sort -V | tail -n 1)
-          if [ -n "$previous_release" ] && [ -d "$previous_release/visual/bitmaps_reference" ]; then
-            mkdir -p tests/reports/visual/bitmaps_reference
-            cp -R "$previous_release/visual/bitmaps_reference/." tests/reports/visual/bitmaps_reference/
-          elif [ -n "$previous_release" ] && [ -d "$previous_release/visual/baselines" ]; then
+          if [ -n "$previous_release" ] && [ -d "$previous_release/visual/baselines" ]; then
             mkdir -p tests/reports/visual/bitmaps_reference
             cp -R "$previous_release/visual/baselines/." tests/reports/visual/bitmaps_reference/
+          elif [ -n "$previous_release" ] && [ -d "$previous_release/visual/bitmaps_reference" ]; then
+            mkdir -p tests/reports/visual/bitmaps_reference
+            cp -R "$previous_release/visual/bitmaps_reference/." tests/reports/visual/bitmaps_reference/
           fi
       - name: Run visual regression tests
         env:
@@ -480,7 +480,11 @@ jobs:
           name: visual-report
           path: reports/visual
       - name: Merge E2E blob reports
-        run: pnpm exec playwright merge-reports --config=tests/configs/playwright.merge.config.ts reports/blob
+        # merge-reports exits non-zero when any merged test failed; the e2e jobs already
+        # report that, and a failed release still needs its reports published
+        run: |
+          pnpm exec playwright merge-reports --config=tests/configs/playwright.merge.config.ts reports/blob \
+            || find reports/allure-results -type f -name '*-result.json' -print -quit | grep -q .
       - name: Redact E2E secrets from merged test artifacts
         env:
           REDACTION_TARGET: reports/allure-results

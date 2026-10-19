@@ -1,4 +1,4 @@
-import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
@@ -43,6 +43,26 @@ describe("Backstop report publishing", () => {
     await expect(readFile(join(destination, "config.js"), "utf8")).resolves.toContain(
       '"./bitmaps_reference/scenario.png"',
     );
+    await expect(readFile(join(destination, "baselines", "scenario.png"), "utf8")).resolves.toBe(
+      "test",
+    );
+  });
+
+  it("does not promote failure diffs to the next baseline", async () => {
+    const { destination, source } = await createReportFixture({ includeTestBitmap: true });
+    await writeFile(join(source, "bitmaps_test", "run", "failed_diff_scenario.png"), "diff");
+    const configPath = join(source, "html_report", "config.js");
+    await writeFile(
+      configPath,
+      (await readFile(configPath, "utf8")).replace(
+        "});",
+        ',"diffImage":"../bitmaps_test/run/failed_diff_scenario.png"});',
+      ),
+    );
+
+    await publishBackstopReport(source, destination);
+
+    await expect(readdir(join(destination, "baselines"))).resolves.toEqual(["scenario.png"]);
   });
 
   it("rejects reports whose test bitmap artifact is incomplete", async () => {
