@@ -141,6 +141,18 @@ jobs:
             mv "$staging_dir" "$runtime_dir"
             trap - EXIT
             rm -rf "${DEPLOY_PATH}/app" "${DEPLOY_PATH}/releases" "${DEPLOY_PATH}/current"
+
+            # Keep the deployed API image plus the two newest older releases for rollback.
+            api_image=$(docker compose --env-file "${runtime_dir}/.env" -f "${runtime_dir}/compose.prod.yml" config --images | head -n 1)
+            api_repo="${api_image%:*}"
+            docker image ls "$api_repo" --format '{{.Tag}}' \
+              | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' \
+              | grep -vxF "$RELEASE_TAG" \
+              | sort -V \
+              | head -n -2 \
+              | while read -r old_tag; do
+                  docker image rm "${api_repo}:${old_tag}" || true
+                done || true
       - name: Write summary
         run: |
           {

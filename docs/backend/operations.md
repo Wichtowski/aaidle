@@ -84,6 +84,10 @@ For an empty volume, run `aidle-seed` once in the same image and with the same `
 Run the container behind a reverse proxy or CDN that handles TLS and any desired rate limits.
 The API does not trust forwarded headers.
 
+After a successful VPS deploy, the deploy workflow removes local API images for older release
+tags, keeping the deployed tag and the two newest earlier tags for rollback. Older tags can
+still be pulled from GHCR.
+
 ### Production security headers
 
 The API adds baseline security headers to every response. The static SPA is served by the
