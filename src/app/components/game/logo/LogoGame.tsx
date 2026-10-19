@@ -115,6 +115,7 @@ export function LogoGame({ requestedDate }: { requestedDate?: string } = {}) {
     <main className="page game-page logo-page">
       <SiteNavbar />
       <GameIntro
+        family="logo"
         completionCount={solved ? (game?.globalCompletionCount ?? null) : null}
         description={
           game?.progress.revealProfile === "gaussian-blur"

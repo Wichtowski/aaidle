@@ -57,17 +57,15 @@ export function GameStreak({ family }: { family: GameFamily }) {
     ? progress.streaks[family]
     : streakForDay(progress.streaks, family, utcDate());
   const label = family[0]!.toUpperCase() + family.slice(1);
+  const detail = unavailable
+    ? "Streak sync unavailable - showing saved progress."
+    : streak.securedToday
+      ? "Streak secured for today"
+      : `Play any ${label} mode today to keep it going.`;
   return (
-    <span className="game-streak" role="status">
+    <span aria-description={detail} className="game-streak" role="status" title={detail}>
       <span aria-hidden="true">🔥</span> {streak.currentStreak} day {label} streak
-      <span className="game-streak__detail">
-        {unavailable
-          ? "Streak sync unavailable - showing saved progress."
-          : streak.securedToday
-            ? "Streak secured for today"
-            : `Play any ${label} mode today to keep it going.`}
-        {!unavailable && streak.securedToday && <span aria-hidden="true"> ✓</span>}
-      </span>
+      {!unavailable && streak.securedToday && <span aria-hidden="true"> ✓</span>}
     </span>
   );
 }

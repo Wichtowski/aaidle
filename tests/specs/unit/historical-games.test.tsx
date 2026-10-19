@@ -129,9 +129,22 @@ describe("historical daily dates", () => {
     guard(compact(adjacentGameDate(today, -1)), "2026-08-15");
     expect(screen.getByText("Game")).toBeTruthy();
     cleanup();
-    for (const invalid of [compact(adjacentGameDate(today, 1)), "20260810", "20260230", "abc"]) {
+    for (const [invalid, title] of [
+      [compact(adjacentGameDate(today, 1)), "This day hasn’t happened yet."],
+      ["20260810", "aAIdle wasn’t around yet."],
+      ["20260230", "That isn’t a daily game date."],
+      ["abc", "That isn’t a daily game date."],
+    ] as const) {
       guard(invalid, today);
       expect(screen.getByText("Daily game unavailable")).toBeTruthy();
+      expect(screen.getByRole("heading", { name: title })).toBeTruthy();
+      expect(screen.getByText(/aAIdle started on August 11, 2026/)).toBeTruthy();
+      expect(screen.getByRole("link", { name: /Play today’s game/ }).getAttribute("href")).toBe(
+        "/timeline",
+      );
+      expect(screen.getByRole("link", { name: /Play the first day/ }).getAttribute("href")).toBe(
+        "/timeline/20260811",
+      );
       cleanup();
     }
     // A fresh server day ahead of a lagging client clock is honoured

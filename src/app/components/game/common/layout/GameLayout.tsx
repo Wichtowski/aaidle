@@ -1,8 +1,11 @@
 import type { ReactNode } from "react";
+import type { GameFamily } from "@lib/validation/streaks";
 import { DailyCountdown } from "./DailyCountdown";
+import { GameStreak } from "./GameStreak";
 
 export function GameIntro({
   eyebrow,
+  family,
   title,
   titleId,
   description,
@@ -16,6 +19,7 @@ export function GameIntro({
   status,
 }: {
   eyebrow: ReactNode;
+  family: GameFamily;
   title: ReactNode;
   titleId?: string;
   description: ReactNode;
@@ -44,7 +48,10 @@ export function GameIntro({
       </h1>
       <p className="lede">{description}</p>
       {navigation}
-      {difficulty}
+      <div className="game-intro__controls">
+        {difficulty}
+        <GameStreak family={family} />
+      </div>
       {reserveInputSlot ? <div className="game-intro__input-slot">{input}</div> : input}
       {status}
     </section>
