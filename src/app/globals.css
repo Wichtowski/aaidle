@@ -1060,11 +1060,17 @@ body.hell-mode .game-placeholder__status {
   justify-items: end;
   gap: 3px;
 }
+.game-intro__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  margin: 28px 0 -12px;
+}
 .game-intro__difficulty {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin: 28px 0 -12px;
 }
 .game-intro__difficulty > span {
   color: var(--muted);
@@ -5049,8 +5055,7 @@ body.hell-mode .completed--timeline {
   align-items: flex-end;
   justify-content: space-between;
   gap: 18px;
-  width: 100%;
-  margin: 28px 0 -12px;
+  flex: 1 1 auto;
 }
 .timeline-speedrun-controls .game-intro__difficulty {
   margin: 0;
@@ -6255,6 +6260,7 @@ body.hell-mode .completed--timeline {
   gap: 0.5rem;
 }
 .game-date-navigation a {
+  display: inline-flex;
   padding: 0.25rem;
   text-decoration: none;
   opacity: 0.7;
@@ -6265,16 +6271,11 @@ body.hell-mode .completed--timeline {
 }
 
 .game-streak {
-  display: block;
-  margin-top: 0.5rem;
-  font-size: 0.8rem;
-  text-transform: none;
-  letter-spacing: normal;
-}
-.game-streak__detail {
-  display: block;
-  opacity: 0.8;
-  font-size: 0.75rem;
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
 }
 
 .game-assists {

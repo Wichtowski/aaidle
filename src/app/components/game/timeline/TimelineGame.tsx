@@ -867,6 +867,7 @@ export function TimelineGame({ requestedDate }: { requestedDate?: string } = {})
     >
       {!focusMode && <SiteNavbar />}
       <GameIntro
+        family="timeline"
         description="Place events in chronological order. Dates stay hidden until every position is correct."
         difficulty={difficultyControls}
         expiresAt={requestedDate ? null : (game?.challenge.expiresAt ?? null)}

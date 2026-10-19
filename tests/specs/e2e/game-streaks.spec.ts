@@ -108,12 +108,12 @@ test("guest family streaks refresh after a win and survive browser reload", asyn
   if (await consent.count()) await consent.first().click();
   const streak = page.locator(".game-streak");
   await expect(streak).toContainText("3 day Classic streak");
-  await expect(streak).toContainText("Play any Classic mode today");
+  await expect(streak).toHaveAttribute("title", /Play any Classic mode today/);
   await page.getByRole("button", { name: "Got it", exact: true }).click();
   await page.getByRole("combobox").fill("Example");
   await page.getByRole("button", { name: /Example model/ }).click();
   await expect(streak).toContainText("4 day Classic streak");
-  await expect(streak).toContainText("Streak secured for today");
+  await expect(streak).toHaveAttribute("title", /Streak secured for today/);
   await expect
     .poll(() =>
       page.evaluate(
@@ -124,5 +124,5 @@ test("guest family streaks refresh after a win and survive browser reload", asyn
     .toBe(today);
   await page.reload();
   await expect(streak).toContainText("4 day Classic streak");
-  await expect(streak).toContainText("Streak secured for today");
+  await expect(streak).toHaveAttribute("title", /Streak secured for today/);
 });

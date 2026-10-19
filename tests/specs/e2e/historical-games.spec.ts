@@ -68,6 +68,11 @@ test("malformed and out-of-range days never fall back to today's game", async ({
   for (const date of ["abc", "20260230", "20260810", "20990101"]) {
     await page.goto(`/classic/llm/${date}`);
     await expect(page.getByText("Daily game unavailable", { exact: true })).toBeVisible();
+    await expect(page.getByText(/aAIdle started on August 11, 2026/)).toBeVisible();
+    await expect(page.getByRole("link", { name: /Play today’s game/ })).toHaveAttribute(
+      "href",
+      "/classic/llm",
+    );
     await expect(page.getByRole("combobox")).toHaveCount(0);
   }
   expect(requests.some((path) => path === "/games/classic/llm/normal")).toBe(false);
@@ -86,5 +91,8 @@ test("historical Classic completion restores on reload without securing today", 
   await expect(page.getByRole("button", { name: "Show winning guess" })).toBeVisible();
   await expect(page.getByRole("combobox")).toHaveCount(0);
   await expect(page.locator(".game-date-navigation")).toContainText("2026-08-20 · History");
-  await expect(page.locator(".game-streak")).toContainText("Play any Classic mode today");
+  await expect(page.locator(".game-streak")).toHaveAttribute(
+    "title",
+    /Play any Classic mode today/,
+  );
 });

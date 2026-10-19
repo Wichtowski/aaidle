@@ -1,4 +1,5 @@
 import { useContext, useEffect } from "react";
+import { FaChevronLeft, FaChevronRight } from "react-icons/fa6";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useLocalProgress } from "@lib/storage/use-local-progress";
 import {
@@ -33,7 +34,7 @@ export function GameDateNavigation({ date, basePath }: { date: string; basePath:
           aria-label="Previous daily game"
           to={dailyGamePath(basePath, adjacentGameDate(date, -1), today)}
         >
-          ←
+          <FaChevronLeft aria-hidden="true" />
         </Link>
       )}
       <span>
@@ -45,7 +46,7 @@ export function GameDateNavigation({ date, basePath }: { date: string; basePath:
           aria-label="Next daily game"
           to={dailyGamePath(basePath, adjacentGameDate(date, 1), today)}
         >
-          →
+          <FaChevronRight aria-hidden="true" />
         </Link>
       )}
     </span>

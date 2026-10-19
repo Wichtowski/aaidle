@@ -69,9 +69,9 @@ describe("family streaks", () => {
       .mockResolvedValue(streaks(true));
     render(<GameStreak family="classic" />);
     expect(await screen.findByText(/3 day Classic streak/)).toBeTruthy();
-    expect(screen.getByText("Play any Classic mode today to keep it going.")).toBeTruthy();
+    expect(screen.getByTitle("Play any Classic mode today to keep it going.")).toBeTruthy();
     act(() => window.dispatchEvent(new Event("aaidle:game-progress")));
-    expect(await screen.findByText(/Streak secured for today/)).toBeTruthy();
+    expect(await screen.findByTitle("Streak secured for today")).toBeTruthy();
     expect(get).toHaveBeenCalledTimes(2);
     expect(readProgress().streaks?.classic.lastStreakDate).toBe(today);
     expect(JSON.parse(window.localStorage.getItem(progressKey)!)).toMatchObject({
@@ -118,9 +118,9 @@ describe("family streaks", () => {
     vi.spyOn(apiClient, "gameStreaks").mockRejectedValue(new Error("offline"));
     render(<GameStreak family="classic" />);
     expect(screen.getByText(/0 day Classic streak/)).toBeTruthy();
-    expect(screen.queryByText(/Streak secured for today/)).toBeNull();
+    expect(screen.queryByTitle("Streak secured for today")).toBeNull();
     await waitFor(() =>
-      expect(screen.getByText("Streak sync unavailable - showing saved progress.")).toBeTruthy(),
+      expect(screen.getByTitle("Streak sync unavailable - showing saved progress.")).toBeTruthy(),
     );
   });
   it("keeps independently persisted family state after a reload and labels sync failures", async () => {
@@ -128,7 +128,7 @@ describe("family streaks", () => {
     vi.spyOn(apiClient, "gameStreaks").mockRejectedValue(new Error("offline"));
     const view = render(<GameStreak family="timeline" />);
     expect(screen.getByText(/0 day Timeline streak/)).toBeTruthy();
-    await waitFor(() => expect(screen.getByText(/sync unavailable/)).toBeTruthy());
+    await waitFor(() => expect(screen.getByTitle(/sync unavailable/)).toBeTruthy());
     view.unmount();
     render(<GameStreak family="classic" />);
     expect(screen.getByText(/3 day Classic streak/)).toBeTruthy();

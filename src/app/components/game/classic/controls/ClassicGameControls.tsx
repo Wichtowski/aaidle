@@ -72,6 +72,7 @@ export function ClassicGameControls({
   ) as ClassicDifficulty[];
   return (
     <GameIntro
+      family="classic"
       completionCount={canGuess ? null : completedCount}
       description={
         category === "hardcore"

@@ -75,6 +75,7 @@ export function EmojiGame({
     <main className="page game-page emoji-page">
       <SiteNavbar />
       <GameIntro
+        family="emoji"
         completionCount={solved ? (game?.globalCompletionCount ?? null) : null}
         description="Use the visual clues to identify the hidden AI system, architecture, algorithm, or operator. Wrong guesses can reveal more clues."
         expiresAt={requestedDate ? null : (game?.challenge.expiresAt ?? null)}
