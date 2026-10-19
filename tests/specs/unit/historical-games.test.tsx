@@ -70,7 +70,8 @@ describe("historical daily dates", () => {
   it("hides the launch-day previous arrow and navigates back to the clean today URL", () => {
     const first = view("2026-08-11", "/classic/llm/20260811");
     expect(screen.queryByRole("link", { name: "Previous daily game" })).toBeNull();
-    expect(screen.getByText(/History/)).toBeTruthy();
+    expect(screen.getByText("2026-08-11")).toBeTruthy();
+    expect(screen.queryByText(/History/)).toBeNull();
     first.unmount();
     view("2026-09-29", "/classic/llm/20260929");
     fireEvent.click(screen.getByRole("link", { name: "Next daily game" }));

@@ -10,7 +10,7 @@ test("authenticated day arrows preserve routes, browser history and date boundar
   await expect(page.getByRole("link", { name: "Next daily game" })).toHaveCount(0);
   await page.getByRole("link", { name: "Previous daily game" }).click();
   await expect(page).toHaveURL(/\/classic\/llm\/20260929$/);
-  await expect(page.locator(".game-date-navigation")).toContainText("2026-09-29 · History");
+  await expect(page.locator(".game-date-navigation")).toHaveText("2026-09-29");
   await page.getByRole("link", { name: "Previous daily game" }).click();
   await expect(page).toHaveURL(/20260928$/);
   await page.goBack();
@@ -21,7 +21,7 @@ test("authenticated day arrows preserve routes, browser history and date boundar
   await page.getByRole("link", { name: "Next daily game" }).click();
   await expect(page).toHaveURL(/\/classic\/llm$/);
   await page.goto("/classic/cv/20260811");
-  await expect(page.locator(".game-date-navigation")).toContainText("2026-08-11 · History");
+  await expect(page.locator(".game-date-navigation")).toHaveText("2026-08-11");
   await expect(page.getByRole("link", { name: "Previous daily game" })).toHaveCount(0);
   await expect(page.getByRole("link", { name: "Next daily game" })).toBeVisible();
   await page.goto("/classic/llm/20260930");
@@ -37,7 +37,7 @@ test("history arrows keep the category's own route segment", async ({ page }) =>
   await expect(page).toHaveURL(/\/classic\/od\/20260929$/);
   await page.reload();
   await expect(page).toHaveURL(/\/classic\/od\/20260929$/);
-  await expect(page.locator(".game-date-navigation")).toContainText("2026-09-29 · History");
+  await expect(page.locator(".game-date-navigation")).toHaveText("2026-09-29");
   await page.getByRole("link", { name: "Next daily game" }).click();
   await expect(page).toHaveURL(/\/classic\/od$/);
 });
@@ -46,10 +46,10 @@ for (const path of ["/classic/llm", "/timeline", "/emoji", "/logo"]) {
   test(`${path} historical games support direct links and reloads`, async ({ page }) => {
     await mockGames(page);
     await page.goto(`${path}/20260820`);
-    await expect(page.locator(".game-date-navigation")).toContainText("2026-08-20 · History");
+    await expect(page.locator(".game-date-navigation")).toHaveText("2026-08-20");
     await expect(page.getByRole("link", { name: "Next daily game" })).toBeVisible();
     await page.reload();
-    await expect(page.locator(".game-date-navigation")).toContainText("2026-08-20 · History");
+    await expect(page.locator(".game-date-navigation")).toHaveText("2026-08-20");
   });
 }
 
@@ -90,7 +90,7 @@ test("historical Classic completion restores on reload without securing today", 
   await page.reload();
   await expect(page.getByRole("button", { name: "Show winning guess" })).toBeVisible();
   await expect(page.getByRole("combobox")).toHaveCount(0);
-  await expect(page.locator(".game-date-navigation")).toContainText("2026-08-20 · History");
+  await expect(page.locator(".game-date-navigation")).toHaveText("2026-08-20");
   await expect(page.locator(".game-streak")).toHaveAttribute(
     "title",
     /Play any Classic mode today/,

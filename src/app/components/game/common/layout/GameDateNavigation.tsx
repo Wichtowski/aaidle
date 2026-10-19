@@ -37,10 +37,7 @@ export function GameDateNavigation({ date, basePath }: { date: string; basePath:
           <FaChevronLeft aria-hidden="true" />
         </Link>
       )}
-      <span>
-        {date}
-        {date < today ? " · History" : ""}
-      </span>
+      <span>{date}</span>
       {date < today && (
         <Link
           aria-label="Next daily game"
