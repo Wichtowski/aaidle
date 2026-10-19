@@ -52,7 +52,11 @@ export async function mockGames(page: Page, signedIn = true) {
   await page.addInitScript(() =>
     localStorage.setItem(
       "aaidle:how-to-play:v1",
-      JSON.stringify({ "classic:llm:normal": true, "classic:cv:normal": true }),
+      JSON.stringify({
+        "classic:llm:normal": true,
+        "classic:cv:normal": true,
+        "classic:object-detection:normal": true,
+      }),
     ),
   );
   await page.route("**/api/v1/**", async (route) => {

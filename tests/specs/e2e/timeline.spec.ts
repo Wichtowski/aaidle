@@ -79,11 +79,13 @@ test("Timeline pointer drag keeps the card preview under the cursor", async ({ p
   if (await rules.count()) await rules.click();
 
   const card = page.getByRole("button", { name: /Model A/ });
+  // The tray sits below the fold on phones, and the mouse only reaches the viewport
+  await card.scrollIntoViewIfNeeded();
   const box = (await card.boundingBox())!;
   const grab = { x: 20, y: 15 };
   await page.mouse.move(box.x + grab.x, box.y + grab.y);
   await page.mouse.down();
-  const cursor = { x: box.x + grab.x + 80, y: box.y + grab.y - 120 };
+  const cursor = { x: box.x + grab.x + 40, y: box.y + grab.y - 60 };
   await page.mouse.move(cursor.x, cursor.y, { steps: 8 });
 
   const preview = page.locator(".timeline-card--pointer-dragging");

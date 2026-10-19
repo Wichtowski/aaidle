@@ -4,7 +4,6 @@ import type { DailyCompletionSummary } from "../../../src/lib/validation/daily-c
 
 test("the last required daily game opens a spoiler-free summary, copies and never repeats after refresh", async ({
   page,
-  context,
 }) => {
   const { complete } = await mockGames(page, false);
   const result = (id: string, label: string) => ({
@@ -50,7 +49,17 @@ test("the last required daily game opens a spoiler-free summary, copies and neve
     };
     await route.fulfill({ json: summary });
   });
-  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  // Clipboard read permissions are Chromium-only, so the copied text is captured instead
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, "clipboard", {
+      configurable: true,
+      value: {
+        writeText: async (text: string) => {
+          (window as unknown as { copiedText: string }).copiedText = text;
+        },
+      },
+    });
+  });
   await page.goto("/classic/llm");
   await expect(page.getByRole("dialog", { name: /daily set complete/i })).toHaveCount(0);
   await page.getByRole("combobox").fill("Example");
@@ -64,7 +73,9 @@ test("the last required daily game opens a spoiler-free summary, copies and neve
   await expect(dialog).not.toContainText("Logo");
   await dialog.getByRole("button", { name: "Copy results" }).click();
   await expect(dialog.getByRole("status")).toContainText("Daily results copied");
-  const copied = await page.evaluate(() => navigator.clipboard.readText());
+  const copied = await page.evaluate(
+    () => (window as unknown as { copiedText: string }).copiedText,
+  );
   expect(copied).toContain("I completed all #aAIdle modes for 2026-09-30 🏅");
   expect(copied).toContain("🤖 LLM: 1");
   expect(copied).toContain("🕰️ Timeline: 2");

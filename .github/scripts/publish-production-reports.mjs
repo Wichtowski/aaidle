@@ -101,13 +101,15 @@ await cp(resolve("reports/lighthouse"), resolve(releaseDirectory, "lighthouse"),
 const visualReportDirectory = resolve(releaseDirectory, "visual");
 await publishBackstopReport(resolve("reports/visual"), visualReportDirectory);
 
-const releases = (await readdir(site, { withFileTypes: true }))
+// A fresh clone gives every release the same mtime, so releases are ordered by version
+const releaseVersion = (name) => name.slice(1).split(".").map(Number);
+const sortedReleases = (await readdir(site, { withFileTypes: true }))
   .filter((entry) => entry.isDirectory() && /^v\d+\.\d+\.\d+$/.test(entry.name))
-  .map(async (entry) => ({
-    name: entry.name,
-    modified: (await stat(resolve(site, entry.name))).mtimeMs,
-  }));
-const sortedReleases = (await Promise.all(releases)).sort((a, b) => b.modified - a.modified);
+  .map((entry) => ({ name: entry.name }))
+  .sort((a, b) => {
+    const [left, right] = [releaseVersion(a.name), releaseVersion(b.name)];
+    return right[0] - left[0] || right[1] - left[1] || right[2] - left[2];
+  });
 await Promise.all(
   sortedReleases
     .slice(7)
