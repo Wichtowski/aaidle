@@ -23,16 +23,20 @@ export function GameDateNavigation({ date, basePath }: { date: string; basePath:
       date === today &&
       location.pathname.endsWith(`/${compactGameDate(today)}`)
     ) {
-      navigate(basePath, { replace: true });
+      navigate(basePath, { replace: true, state: location.state });
     }
-  }, [auth?.user, basePath, date, location.pathname, navigate, today]);
+  }, [auth?.user, basePath, date, location.pathname, location.state, navigate, today]);
   if (!auth?.user || !today || date < firstGameDate || date > today) return <>{date}</>;
+  const stepState = {
+    gameDateSteps: ((location.state as { gameDateSteps?: number } | null)?.gameDateSteps ?? 0) + 1,
+  };
   return (
     <span className="game-date-navigation" role="group" aria-label="Daily game dates">
       {date > firstGameDate && (
         <Link
           aria-label="Previous daily game"
           to={dailyGamePath(basePath, adjacentGameDate(date, -1), today)}
+          state={stepState}
         >
           <FaChevronLeft aria-hidden="true" />
         </Link>
@@ -42,6 +46,7 @@ export function GameDateNavigation({ date, basePath }: { date: string; basePath:
         <Link
           aria-label="Next daily game"
           to={dailyGamePath(basePath, adjacentGameDate(date, 1), today)}
+          state={stepState}
         >
           <FaChevronRight aria-hidden="true" />
         </Link>

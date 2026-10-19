@@ -21,13 +21,17 @@ export function GameEyebrow({
   return (
     <PageEyebrow>
       <FadeSwap identity={`${String(game)}:${String(date)}:${String(variant)}`}>
-        {game} ·{" "}
-        {typeof date === "string" ? (
-          <GameDateNavigation date={date} basePath={historyPath ?? `/${family}`} />
-        ) : (
-          date
-        )}{" "}
-        · {variant}
+        <span className="game-eyebrow">
+          <span>{game}</span>
+          <span aria-hidden="true">·</span>
+          {typeof date === "string" ? (
+            <GameDateNavigation date={date} basePath={historyPath ?? `/${family}`} />
+          ) : (
+            <span>{date}</span>
+          )}
+          <span aria-hidden="true">·</span>
+          <span>{variant}</span>
+        </span>
       </FadeSwap>
       <DailySummaryButton date={typeof date === "string" ? date : undefined} />
     </PageEyebrow>
