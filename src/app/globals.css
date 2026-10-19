@@ -5552,6 +5552,26 @@ body.hell-mode .completed--timeline {
   cursor: grabbing;
   transform: translateY(-4px) scale(1.01);
 }
+.timeline-card--pointer-dragging {
+  position: fixed;
+  z-index: 20;
+  animation: none;
+  border-color: var(--accent);
+  box-shadow: 0 12px 28px rgb(23 36 29 / 20%);
+  pointer-events: none;
+  will-change: left, top;
+}
+.timeline-card--pointer-returning {
+  box-shadow: 0 6px 14px rgb(23 36 29 / 12%);
+  opacity: 0.92;
+}
+.timeline-card--pointer-snapping {
+  box-shadow: 0 4px 10px rgb(23 36 29 / 10%);
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
 .timeline-card--drag-origin {
   animation: none;
   display: grid;
