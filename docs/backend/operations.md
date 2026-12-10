@@ -81,6 +81,11 @@ docker run --rm -p 8080:8080 -v aidle_data:/data \
 ```
 
 For an empty volume, run `aidle-seed` once in the same image and with the same `/data` volume.
+
+The image healthcheck runs `aidle-api healthcheck` in exec form every 30 seconds. The subcommand
+sends one request to `/api/v1/health` with `HEALTH_KEY` and exits 0 only on HTTP 200, so no shell
+or curl processes run inside the container. Production Compose also sets `init: true` and
+`pids_limit: 256`.
 Run the container behind a reverse proxy or CDN that handles TLS and any desired rate limits.
 The API does not trust forwarded headers.
 
@@ -101,6 +106,10 @@ inside the `aaidle.com` site block and reload Caddy. This enables CSP, HSTS, COO
 protection, and a restrictive Permissions Policy for the browser-facing site. Hardcore audio
 and cover files are served from the same origin; review the CSP before adding any third-party
 script, frame, connection, or media source.
+
+The CSP allows no inline scripts: put startup code in `public/` files such as `public/hell-mode.js`.
+Cloudflare injects a bot-detection script into HTML, and it copies the per-request nonce from the
+CSP header onto that script, so keep the `'nonce-{http.request.uuid}'` source in `script-src`.
 
 ## Backup and restore
 
