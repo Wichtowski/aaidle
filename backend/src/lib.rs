@@ -8,6 +8,7 @@ pub mod domain;
 pub mod dto;
 pub mod email;
 pub mod error;
+pub mod healthcheck;
 pub mod issues;
 pub mod logo_images;
 pub mod progress;

@@ -7,6 +7,7 @@ use aidle_api::{
     config::AppConfig,
     db,
     error::{AppError, AppResult},
+    healthcheck,
     state::AppState,
 };
 use tokio::signal;
@@ -16,6 +17,10 @@ use tracing_subscriber::EnvFilter;
 #[tokio::main]
 async fn main() -> AppResult<()> {
     dotenvy::dotenv().ok();
+    if healthcheck_requested(std::env::args()) {
+        let config = AppConfig::from_env()?;
+        std::process::exit(healthcheck::run(config.bind_addr, &config.health_key));
+    }
     tracing_subscriber::fmt()
         .with_env_filter(EnvFilter::try_from_default_env().unwrap_or(EnvFilter::new("info")))
         .compact()
@@ -64,6 +69,10 @@ async fn serve(
 
 fn migrate_only(args: impl IntoIterator<Item = String>) -> bool {
     args.into_iter().nth(1).as_deref() == Some("migrate")
+}
+
+fn healthcheck_requested(args: impl IntoIterator<Item = String>) -> bool {
+    args.into_iter().nth(1).as_deref() == Some("healthcheck")
 }
 
 fn rate_limit_retention_cutoff(now_millis: i128) -> i64 {

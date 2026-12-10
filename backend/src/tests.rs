@@ -18,6 +18,18 @@ fn migrate_command_is_only_selected_by_the_first_argument() {
     assert!(!migrate_only(Vec::new()));
 }
 
+#[test]
+fn healthcheck_command_is_only_selected_by_the_first_argument() {
+    assert!(healthcheck_requested(args(&["aidle-api", "healthcheck"])));
+    assert!(!healthcheck_requested(args(&["aidle-api"])));
+    assert!(!healthcheck_requested(args(&[
+        "aidle-api",
+        "migrate",
+        "healthcheck"
+    ])));
+    assert!(!healthcheck_requested(Vec::new()));
+}
+
 fn config(bind_addr: SocketAddr) -> Arc<AppConfig> {
     Arc::new(AppConfig {
         environment: AppEnvironment::Local,

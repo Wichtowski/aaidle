@@ -16,6 +16,8 @@ on:
         required: true
       AAIDLE_VPS_SSH_KEY:
         required: true
+      AAIDLE_VPS_PORT:
+        required: false
       AAIDLE_DEPLOY_PATH:
         required: true
       AAIDLE_DAILY_SELECTION_SECRET:
@@ -95,6 +97,7 @@ jobs:
           host: ${{ secrets.AAIDLE_VPS_HOST }}
           username: ${{ secrets.AAIDLE_VPS_USER }}
           key: ${{ secrets.AAIDLE_VPS_SSH_KEY }}
+          port: ${{ secrets.AAIDLE_VPS_PORT || '22' }}
           source: compose.prod.yml,aaidle.env,aaidle-web.tar.gz
           target: /tmp
       - name: Deploy approved release
@@ -103,6 +106,7 @@ jobs:
           host: ${{ secrets.AAIDLE_VPS_HOST }}
           username: ${{ secrets.AAIDLE_VPS_USER }}
           key: ${{ secrets.AAIDLE_VPS_SSH_KEY }}
+          port: ${{ secrets.AAIDLE_VPS_PORT || '22' }}
           command_timeout: 20m
           envs: DEPLOY_PATH,RELEASE_TAG
           script: |
