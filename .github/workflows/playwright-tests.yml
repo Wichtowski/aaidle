@@ -409,12 +409,14 @@ jobs:
         env:
           AAIDLE_CF_E2E_TOKEN: ${{ secrets.AAIDLE_CF_E2E_TOKEN }}
         run: |
-          if find tests/reports/visual/bitmaps_reference -type f -print -quit 2>/dev/null | grep -q .; then
-            pnpm run visual:test
-          else
+          references=tests/reports/visual/bitmaps_reference
+          if ! find "$references" -type f -print -quit 2>/dev/null | grep -q .; then
             pnpm run visual:reference
-            pnpm run visual:test
+          elif ! find "$references" -name 'aaidle-visual-regression_Fixed_*.png' -print -quit | grep -q .; then
+            # Seed the renamed fixture scenarios once and keep the other release baselines
+            pnpm run visual:reference --filter='^Fixed '
           fi
+          pnpm run visual:test
       - name: ${{ env.UPLOAD_ARTIFACTS }}
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1

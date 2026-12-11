@@ -1,3 +1,5 @@
+const { date, games } = require("./daily-games.cjs");
+
 const globalLeaderboard = {
   rank: 1,
   displayName: "runner",
@@ -33,6 +35,19 @@ module.exports = async (page, scenario, _viewport, _isReference, browserContext)
         sameSite: "Lax",
       },
     ]);
+  }
+
+  const game = games[scenario.label];
+  if (game) {
+    await page.clock.setFixedTime(new Date(`${date}T12:00:00Z`));
+    await page.route(`**/api/v1/games/${game.path}`, (route) =>
+      route.fulfill({ json: game.payload }),
+    );
+  }
+  if (scenario.label === "Fixed Classic") {
+    await page.addInitScript(() => {
+      localStorage.setItem("aaidle:how-to-play:v1", JSON.stringify({ "classic:llm:normal": true }));
+    });
   }
 
   if (scenario.label === "Timeline global leaderboard") {
