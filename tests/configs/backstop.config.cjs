@@ -21,9 +21,9 @@ module.exports = {
   scenarios: [
     { label: "Homepage", url: `${baseUrl}/` },
     { label: "Cookie Banner", url: `${baseUrl}/` },
-    { label: "Classic", url: `${baseUrl}/classic` },
-    { label: "Emoji", url: `${baseUrl}/emoji` },
-    { label: "Timeline", url: `${baseUrl}/timeline` },
+    { label: "Fixed Classic", url: `${baseUrl}/classic` },
+    { label: "Fixed Emoji", url: `${baseUrl}/emoji` },
+    { label: "Fixed Timeline", url: `${baseUrl}/timeline` },
     { label: "Timeline global leaderboard", url: `${baseUrl}/timeline/leaderboard` },
     {
       label: "Timeline daily leaderboard",

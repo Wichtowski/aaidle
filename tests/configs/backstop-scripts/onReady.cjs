@@ -1,4 +1,8 @@
-module.exports = async (page) => {
+const { games } = require("./daily-games.cjs");
+
+module.exports = async (page, scenario) => {
+  const game = games[scenario.label];
+  if (game) await page.locator(game.ready).waitFor({ state: "visible" });
   await page.addStyleTag({
     content: `
       *, *::before, *::after {
