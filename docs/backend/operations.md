@@ -92,6 +92,9 @@ The API does not trust forwarded headers.
 After a successful VPS deploy, the deploy workflow removes local API images for older release
 tags, keeping the deployed tag and the two newest earlier tags for rollback. Older tags can
 still be pulled from GHCR.
+The workflow selects the first image while draining Compose output in full, without closing
+its pipe early through `head` under `pipefail`. Deployment errors report the failing line and exit code,
+not the command or its potentially sensitive arguments.
 
 Post-deploy test reports are published to the `gh-pages` branch (reports.aaidle.com) even
 when tests fail, keeping the seven newest releases by version. Each release's visual screenshots
