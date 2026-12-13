@@ -5,9 +5,154 @@
     "name": "OpenAI, Inc. incorporated",
     "minPool": 0,
     "provider": "OpenAI",
-    "categories": ["language-model"],
+    "categories": [
+      "language-model"
+    ],
     "releaseDate": "2015-12-08",
     "yearAnnotation": "Legal incorporation in Delaware; OpenAI was publicly announced on December 11, 2015",
     "sourceUrl": "https://s.wsj.net/public/resources/documents/musk-suit-openai-altman-march-2024.pdf#page=37"
+  },
+  {
+    "id": "deepmind-imo-2024-silver",
+    "kind": "event",
+    "name": "AlphaProof and AlphaGeometry 2 reach IMO silver-medal standard",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2024-07-25",
+    "yearAnnotation": "Solved 4 of 6 IMO 2024 problems for 28/42 points after experts translated the problems into Lean; some took up to three days",
+    "sourceUrl": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/"
+  },
+  {
+    "id": "openai-imo-2025-gold",
+    "kind": "event",
+    "name": "OpenAI experimental model claims IMO gold-medal score",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2025-07-19",
+    "yearAnnotation": "Scored 35/42 on IMO 2025 problems as graded by three former medalists, not by official IMO coordinators",
+    "sourceUrl": "https://simonwillison.net/2025/Jul/19/openai-gold-medal-math-olympiad/"
+  },
+  {
+    "id": "deepmind-imo-2025-gold",
+    "kind": "event",
+    "name": "Gemini Deep Think officially achieves IMO gold-medal standard",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2025-07-21",
+    "yearAnnotation": "Solved 5 of 6 IMO 2025 problems in natural language within the time limit; results were certified by IMO coordinators",
+    "sourceUrl": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+  },
+  {
+    "id": "alpoge-claude-jacobian-counterexample",
+    "kind": "event",
+    "name": "Jacobian conjecture refuted in dimension three with Claude",
+    "minPool": 2,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-07-19",
+    "yearAnnotation": "Levent Alpöge announced an explicit three-dimensional counterexample found with Claude Fable; the two-dimensional case remains open",
+    "sourceUrl": "https://arxiv.org/abs/2608.00222"
+  },
+  {
+    "id": "claude-formalizes-fermats-last-theorem",
+    "kind": "event",
+    "name": "Claude completes a Lean proof of Fermat's Last Theorem",
+    "minPool": 1,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-09-04",
+    "yearAnnotation": "About 13 million lines of Lean written largely autonomously over 11 days, following a simplified version of Wiles's proof",
+    "sourceUrl": "https://www.anthropic.com/research/formalizing-fermats-last-theorem"
+  },
+  {
+    "id": "openai-navier-stokes-forced-blowup",
+    "kind": "event",
+    "name": "OpenAI claims a forced Navier–Stokes blow-up proof",
+    "minPool": 0,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-09-08",
+    "yearAnnotation": "Covers the externally forced case (Clay statements C and D), not the unforced problem; OpenAI said it would not claim the prize",
+    "sourceUrl": "https://openai.com/index/navier-stokes-solution/"
+  },
+  {
+    "id": "openai-722-math-manuscripts",
+    "kind": "event",
+    "name": "OpenAI publishes 722 AI-generated math manuscripts",
+    "minPool": 2,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-10-06",
+    "yearAnnotation": "Three of the manuscripts were withdrawn the next day after a shared sign error invalidated their construction",
+    "sourceUrl": "https://tech-insider.org/openai-withdraws-3-math-papers-722-dump-2026/"
+  },
+  {
+    "id": "openai-yang-mills-existence",
+    "kind": "event",
+    "name": "OpenAI announces a pure Yang–Mills existence proof",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-10-26",
+    "yearAnnotation": "Covers only the existence half of the Yang–Mills Millennium problem; the mass gap remains open",
+    "sourceUrl": "https://openai.com/index/building-scientific-understanding-with-academic-communities/"
+  },
+  {
+    "id": "nvidia-ceo-admits-affair-investigation",
+    "kind": "event",
+    "name": "NVIDIA CEO Jensen Huang admits affair as board opens investigation",
+    "minPool": 1,
+    "provider": "NVIDIA",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-11-08",
+    "yearAnnotation": "Huang told employees he was unfaithful to his wife; the board opened an independent probe into reports he was targeted by a foreign intelligence effort, which is unconfirmed",
+    "sourceUrl": "https://abc7news.com/20024740/"
+  },
+  {
+    "id": "alpoge-claude-riemann-hypothesis",
+    "kind": "event",
+    "name": "Riemann Hypothesis proved in Lean by Levent Alpöge with Claude",
+    "minPool": 0,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-11-20",
+    "yearAnnotation": "A roughly 17-million-line Lean proof, certified by the Lean FRO and Mathlib Initiative on November 21; no human-readable proof accompanied it",
+    "sourceUrl": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+  },
+  {
+    "id": "openai-smooth-4d-poincare-disproof",
+    "kind": "event",
+    "name": "OpenAI claims a disproof of the smooth 4D Poincaré conjecture",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-12-04",
+    "yearAnnotation": "The Lean proof checks only the existence of an exotic four-sphere; outside verification of the manuscripts was still pending",
+    "sourceUrl": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof"
   }
 ]

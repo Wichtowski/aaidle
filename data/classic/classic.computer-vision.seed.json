@@ -3329,5 +3329,222 @@
         "license": "apache-2.0"
       }
     }
+  },
+  {
+    "id": "sam-3",
+    "name": "Segment Anything 3",
+    "modelClass": "vision",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Meta",
+    "family": ["SAM", "Segment", "Anything", "3"],
+    "aliases": ["SAM 3", "SAM3"],
+    "categories": ["computer-vision", "segmentation", "video"],
+    "inputModalities": ["image", "video", "text", "points", "boxes"],
+    "outputModalities": ["segmentation-mask", "bounding-boxes"],
+    "useCases": ["vision", "segmentation", "object-tracking"],
+    "weightAvailability": "restricted",
+    "country": "United States",
+    "releaseDate": "2025-11-19",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": [
+          "image-segmentation",
+          "video-segmentation",
+          "instance-segmentation",
+          "zero-shot-segmentation"
+        ],
+        "architecture": ["detr", "vision-transformer"],
+        "trainingDatasets": ["sa-co"],
+        "license": "sam-license"
+      }
+    }
+  },
+  {
+    "id": "dinov3",
+    "name": "DINOv3",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 1,
+    "provider": "Meta",
+    "family": ["DINO", "v3"],
+    "aliases": ["DINO v3", "DINOv3 ViT-7B"],
+    "categories": ["computer-vision", "image-classification", "embedding"],
+    "inputModalities": ["image"],
+    "outputModalities": ["embeddings"],
+    "useCases": ["vision", "embeddings", "classification", "segmentation"],
+    "weightAvailability": "restricted",
+    "country": "United States",
+    "releaseDate": "2025-08-14",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": [
+          "image-embedding",
+          "image-classification",
+          "semantic-segmentation"
+        ],
+        "architecture": ["vision-transformer", "convnext"],
+        "trainingDatasets": ["lvd-1689m"],
+        "license": "dinov3-license"
+      }
+    }
+  },
+  {
+    "id": "siglip-2-base-patch16-224",
+    "name": "SigLIP 2 Base Patch16-224",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Google",
+    "family": ["SigLIP", "2", "Base", "Patch16", "224"],
+    "aliases": ["SigLIP 2", "SigLIP2", "google/siglip2-base-patch16-224"],
+    "categories": [
+      "computer-vision",
+      "multimodal",
+      "embedding",
+      "multilingual"
+    ],
+    "inputModalities": ["image", "text"],
+    "outputModalities": ["embeddings"],
+    "useCases": ["vision", "embeddings", "classification"],
+    "weightAvailability": "open",
+    "country": "United States",
+    "releaseDate": "2025-02-20",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": ["image-embedding", "image-classification"],
+        "architecture": ["dual-encoder", "vision-transformer"],
+        "trainingDatasets": ["webli"],
+        "license": "apache-2.0"
+      }
+    }
+  },
+  {
+    "id": "depth-anything-v2",
+    "name": "Depth Anything V2",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 2,
+    "provider": "HKU / TikTok",
+    "family": ["Depth", "Anything", "V2"],
+    "aliases": ["Depth Anything 2", "DepthAnythingV2"],
+    "categories": ["computer-vision", "depth-estimation"],
+    "inputModalities": ["image"],
+    "outputModalities": ["depth-map"],
+    "useCases": ["vision", "depth-estimation"],
+    "weightAvailability": "open",
+    "country": "Hong Kong / China",
+    "releaseDate": "2024-06-14",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": ["depth-estimation"],
+        "architecture": ["dinov2", "dpt"],
+        "trainingDatasets": [
+          "synthetic-labeled-images",
+          "unlabeled-real-images"
+        ],
+        "license": null
+      }
+    }
+  },
+  {
+    "id": "yolov12",
+    "name": "YOLOv12",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 1,
+    "provider": "University at Buffalo, SUNY / UCAS",
+    "family": ["YOLO", "v12"],
+    "aliases": ["YOLO v12", "YOLO12"],
+    "categories": ["computer-vision", "object-detection"],
+    "inputModalities": ["image"],
+    "outputModalities": ["bounding-boxes", "labels"],
+    "useCases": ["object-detection", "vision", "real-time-inference"],
+    "weightAvailability": "open",
+    "country": "United States / China",
+    "releaseDate": "2025-02-18",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": ["object-detection"],
+        "architecture": ["yolo", "attention"],
+        "trainingDatasets": ["coco"],
+        "license": "agpl-3.0"
+      }
+    }
+  },
+  {
+    "id": "yolov9",
+    "name": "YOLOv9",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 1,
+    "provider": "Academia Sinica",
+    "family": ["YOLO", "v9"],
+    "aliases": ["YOLO v9", "YOLOv9 GELAN"],
+    "categories": ["computer-vision", "object-detection"],
+    "inputModalities": ["image"],
+    "outputModalities": ["bounding-boxes", "labels"],
+    "useCases": ["object-detection", "vision", "real-time-inference"],
+    "weightAvailability": "open",
+    "country": "Taiwan",
+    "releaseDate": "2024-02-21",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": ["object-detection"],
+        "architecture": ["yolo", "gelan"],
+        "trainingDatasets": ["coco"],
+        "license": "gpl-3.0"
+      }
+    }
+  },
+  {
+    "id": "d-fine",
+    "name": "D-FINE",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 2,
+    "provider": "University of Science and Technology of China",
+    "family": ["D-FINE", "DETR"],
+    "aliases": ["DFINE", "D FINE"],
+    "categories": ["computer-vision", "object-detection"],
+    "inputModalities": ["image"],
+    "outputModalities": ["bounding-boxes", "labels"],
+    "useCases": ["object-detection", "vision", "real-time-inference"],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2024-10-18",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": ["object-detection"],
+        "architecture": ["d-fine", "rt-detr", "detr"],
+        "trainingDatasets": ["coco-2017", "objects365"],
+        "license": "apache-2.0"
+      }
+    }
+  },
+  {
+    "id": "yolox",
+    "name": "YOLOX",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 2,
+    "provider": "Megvii",
+    "family": ["YOLO", "X"],
+    "aliases": ["YOLO X"],
+    "categories": ["computer-vision", "object-detection"],
+    "inputModalities": ["image"],
+    "outputModalities": ["bounding-boxes", "labels"],
+    "useCases": ["object-detection", "vision", "real-time-inference"],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2021-07-18",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": ["object-detection"],
+        "architecture": ["yolo"],
+        "trainingDatasets": ["coco"],
+        "license": "apache-2.0"
+      }
+    }
   }
 ]

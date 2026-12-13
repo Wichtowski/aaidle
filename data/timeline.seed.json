@@ -464,6 +464,17 @@
     "releaseDate": "1986-01-01"
   },
   {
+    "id": "clahe",
+    "kind": "model",
+    "name": "CLAHE",
+    "minPool": 1,
+    "provider": "Stephen M. Pizer and colleagues",
+    "categories": [
+      "filters"
+    ],
+    "releaseDate": "1987"
+  },
+  {
     "id": "harris-corner-detector",
     "kind": "model",
     "name": "Harris Corner Detector",
@@ -473,6 +484,17 @@
       "filters"
     ],
     "releaseDate": "1988"
+  },
+  {
+    "id": "anisotropic-diffusion",
+    "kind": "model",
+    "name": "Anisotropic Diffusion",
+    "minPool": 2,
+    "provider": "Pietro Perona and Jitendra Malik",
+    "categories": [
+      "filters"
+    ],
+    "releaseDate": "1990"
   },
   {
     "id": "independent-component-analysis",
@@ -533,6 +555,18 @@
     ],
     "releaseDate": "1995",
     "yearAnnotation": "Cortes and Vapnik published the soft-margin support-vector network in September 1995 while both were affiliated with AT&T Bell Laboratories in the United States; earlier support-vector formulations predate this paper."
+  },
+  {
+    "id": "bagging",
+    "kind": "model",
+    "name": "Bagging",
+    "minPool": 1,
+    "provider": "Leo Breiman",
+    "categories": [
+      "classical-ml"
+    ],
+    "releaseDate": "1996",
+    "yearAnnotation": "Breiman published Bagging Predictors in the August 1996 issue of Machine Learning; the publisher establishes the month and year, not a release day."
   },
   {
     "id": "dbscan",
@@ -678,6 +712,30 @@
     "releaseDate": "2000"
   },
   {
+    "id": "isomap",
+    "kind": "model",
+    "name": "Isomap",
+    "minPool": 2,
+    "provider": "Joshua B. Tenenbaum, Vin de Silva, John C. Langford",
+    "categories": [
+      "classical-ml"
+    ],
+    "releaseDate": "2000-12-22",
+    "yearAnnotation": "Tenenbaum, de Silva and Langford published the Isomap paper in Science on December 22, 2000, with Stanford and Carnegie Mellon affiliations."
+  },
+  {
+    "id": "locally-linear-embedding",
+    "kind": "model",
+    "name": "Locally Linear Embedding",
+    "minPool": 2,
+    "provider": "Sam T. Roweis, Lawrence K. Saul",
+    "categories": [
+      "classical-ml"
+    ],
+    "releaseDate": "2000-12-22",
+    "yearAnnotation": "Roweis and Saul published Locally Linear Embedding in Science on December 22, 2000, with University College London (Gatsby Unit) and AT&T Labs affiliations."
+  },
+  {
     "id": "conditional-random-field",
     "kind": "model",
     "name": "Conditional Random Field",
@@ -740,6 +798,17 @@
     "releaseDate": "2001-01-01"
   },
   {
+    "id": "mser",
+    "kind": "model",
+    "name": "MSER",
+    "minPool": 2,
+    "provider": "Jiri Matas, Ondrej Chum, Martin Urban and Tomas Pajdla",
+    "categories": [
+      "filters"
+    ],
+    "releaseDate": "2002"
+  },
+  {
     "id": "grabcut",
     "kind": "model",
     "name": "GrabCut",
@@ -784,6 +853,29 @@
       "filters"
     ],
     "releaseDate": "2005"
+  },
+  {
+    "id": "non-local-means",
+    "kind": "model",
+    "name": "Non-Local Means",
+    "minPool": 1,
+    "provider": "Antoni Buades, Bartomeu Coll and Jean-Michel Morel",
+    "categories": [
+      "filters"
+    ],
+    "releaseDate": "2005"
+  },
+  {
+    "id": "extra-trees",
+    "kind": "model",
+    "name": "Extra Trees",
+    "minPool": 2,
+    "provider": "Pierre Geurts, Damien Ernst, Louis Wehenkel",
+    "categories": [
+      "classical-ml"
+    ],
+    "releaseDate": "2006",
+    "yearAnnotation": "Geurts, Ernst and Wehenkel published Extremely Randomized Trees online on March 2, 2006 (Machine Learning 63, April 2006) at the University of Liege, Belgium; a 2003 technical report preceded it."
   },
   {
     "id": "surf",
@@ -838,6 +930,17 @@
     "name": "BRIEF",
     "minPool": 1,
     "provider": "Michael Calonder, Vincent Lepetit, Christoph Strecha and Pascal Fua",
+    "categories": [
+      "filters"
+    ],
+    "releaseDate": "2010"
+  },
+  {
+    "id": "guided-filter",
+    "kind": "model",
+    "name": "Guided Filter",
+    "minPool": 2,
+    "provider": "Kaiming He, Jian Sun and Xiaoou Tang",
     "categories": [
       "filters"
     ],
@@ -1313,6 +1416,18 @@
     "releaseDate": "2018-01-13"
   },
   {
+    "id": "umap",
+    "kind": "model",
+    "name": "UMAP",
+    "minPool": 1,
+    "provider": "Leland McInnes, John Healy, James Melville",
+    "categories": [
+      "classical-ml"
+    ],
+    "releaseDate": "2018-02-09",
+    "yearAnnotation": "McInnes, Healy and Melville submitted the UMAP paper to arXiv on February 9, 2018 with Tutte Institute for Mathematics and Computing affiliations; the reference umap-learn implementation is BSD-3-Clause."
+  },
+  {
     "id": "yolov3",
     "kind": "model",
     "name": "YOLOv3",
@@ -1654,6 +1769,17 @@
     "releaseDate": "2020-05-27"
   },
   {
+    "id": "gpt-3",
+    "kind": "model",
+    "name": "GPT-3",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2020-05-28"
+  },
+  {
     "id": "bigbird",
     "kind": "model",
     "name": "BigBird",
@@ -1776,6 +1902,18 @@
       "multilingual"
     ],
     "releaseDate": "2021-06-02"
+  },
+  {
+    "id": "yolox",
+    "kind": "model",
+    "name": "YOLOX",
+    "minPool": 2,
+    "provider": "Megvii",
+    "categories": [
+      "computer-vision",
+      "object-detection"
+    ],
+    "releaseDate": "2021-07-18"
   },
   {
     "id": "plt5-base",
@@ -1964,6 +2102,28 @@
     "releaseDate": "2023-03-01"
   },
   {
+    "id": "claude-1",
+    "kind": "model",
+    "name": "Claude 1",
+    "minPool": 2,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2023-03-14"
+  },
+  {
+    "id": "claude-instant",
+    "kind": "model",
+    "name": "Claude Instant",
+    "minPool": 2,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2023-03-14"
+  },
+  {
     "id": "gpt-4",
     "kind": "model",
     "name": "GPT-4",
@@ -2038,6 +2198,17 @@
     "releaseDate": "2023-05-19"
   },
   {
+    "id": "claude-2",
+    "kind": "model",
+    "name": "Claude 2",
+    "minPool": 1,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2023-07-11"
+  },
+  {
     "id": "llama-2-70b-chat",
     "kind": "model",
     "name": "Llama 2 70B Chat",
@@ -2094,6 +2265,17 @@
       "multimodal"
     ],
     "releaseDate": "2023-11-06"
+  },
+  {
+    "id": "claude-2-1",
+    "kind": "model",
+    "name": "Claude 2.1",
+    "minPool": 1,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2023-11-21"
   },
   {
     "id": "mixtral-8x7b-instruct",
@@ -2178,6 +2360,18 @@
       "multimodal"
     ],
     "releaseDate": "2024-02-15"
+  },
+  {
+    "id": "yolov9",
+    "kind": "model",
+    "name": "YOLOv9",
+    "minPool": 1,
+    "provider": "Academia Sinica",
+    "categories": [
+      "computer-vision",
+      "object-detection"
+    ],
+    "releaseDate": "2024-02-21"
   },
   {
     "id": "claude-3-opus",
@@ -2370,6 +2564,18 @@
     "releaseDate": "2024-06-07"
   },
   {
+    "id": "depth-anything-v2",
+    "kind": "model",
+    "name": "Depth Anything V2",
+    "minPool": 2,
+    "provider": "HKU / TikTok",
+    "categories": [
+      "computer-vision",
+      "depth-estimation"
+    ],
+    "releaseDate": "2024-06-14"
+  },
+  {
     "id": "florence-2-large",
     "kind": "model",
     "name": "Florence-2 Large",
@@ -2418,6 +2624,30 @@
       "coding"
     ],
     "releaseDate": "2024-06-27"
+  },
+  {
+    "id": "mamba-codestral-7b",
+    "kind": "model",
+    "name": "Mamba Codestral 7B",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "releaseDate": "2024-07-16"
+  },
+  {
+    "id": "mathstral-7b",
+    "kind": "model",
+    "name": "Mathstral 7B",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "reasoning"
+    ],
+    "releaseDate": "2024-07-16"
   },
   {
     "id": "gpt-4o-mini",
@@ -2480,6 +2710,19 @@
     "releaseDate": "2024-07-24"
   },
   {
+    "id": "deepmind-imo-2024-silver",
+    "kind": "event",
+    "name": "AlphaProof and AlphaGeometry 2 reach IMO silver-medal standard",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2024-07-25",
+    "yearAnnotation": "Solved 4 of 6 IMO 2024 problems for 28/42 points after experts translated the problems into Lean; some took up to three days",
+    "sourceUrl": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/"
+  },
+  {
     "id": "sam-2",
     "kind": "model",
     "name": "Segment Anything 2",
@@ -2538,6 +2781,31 @@
       "coding"
     ],
     "releaseDate": "2024-09-05"
+  },
+  {
+    "id": "pixtral-12b",
+    "kind": "model",
+    "name": "Pixtral 12B",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "releaseDate": "2024-09-11"
+  },
+  {
+    "id": "o1-mini",
+    "kind": "model",
+    "name": "o1-mini",
+    "minPool": 2,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2024-09-12"
   },
   {
     "id": "qwen2-5-14b-instruct",
@@ -2650,6 +2918,40 @@
     "releaseDate": "2024-09-27"
   },
   {
+    "id": "ministral-3b",
+    "kind": "model",
+    "name": "Ministral 3B",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2024-10-16"
+  },
+  {
+    "id": "ministral-8b",
+    "kind": "model",
+    "name": "Ministral 8B",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2024-10-16"
+  },
+  {
+    "id": "d-fine",
+    "kind": "model",
+    "name": "D-FINE",
+    "minPool": 2,
+    "provider": "University of Science and Technology of China",
+    "categories": [
+      "computer-vision",
+      "object-detection"
+    ],
+    "releaseDate": "2024-10-18"
+  },
+  {
     "id": "claude-3-5-haiku",
     "kind": "model",
     "name": "Claude 3.5 Haiku",
@@ -2673,6 +2975,18 @@
     "releaseDate": "2024-10-24"
   },
   {
+    "id": "aya-expanse-8b",
+    "kind": "model",
+    "name": "Aya Expanse 8B",
+    "minPool": 2,
+    "provider": "Cohere",
+    "categories": [
+      "language-model",
+      "multilingual"
+    ],
+    "releaseDate": "2024-10-24"
+  },
+  {
     "id": "qwen2-5-coder-32b",
     "kind": "model",
     "name": "Qwen2.5-Coder 32B",
@@ -2683,6 +2997,18 @@
       "coding"
     ],
     "releaseDate": "2024-11-12"
+  },
+  {
+    "id": "pixtral-large",
+    "kind": "model",
+    "name": "Pixtral Large",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "releaseDate": "2024-11-18"
   },
   {
     "id": "amazon-nova-canvas",
@@ -2780,6 +3106,18 @@
     "releaseDate": "2024-12-12"
   },
   {
+    "id": "command-r7b",
+    "kind": "model",
+    "name": "Command R7B",
+    "minPool": 1,
+    "provider": "Cohere",
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "releaseDate": "2024-12-13"
+  },
+  {
     "id": "granite-3-1-8b-instruct",
     "kind": "model",
     "name": "Granite 3.1 8B Instruct",
@@ -2831,13 +3169,14 @@
     "releaseDate": "2025"
   },
   {
-    "id": "grok-3",
+    "id": "mmbert-base",
     "kind": "model",
-    "name": "Grok 3",
-    "minPool": 0,
-    "provider": "xAI",
+    "name": "mmBERT Base",
+    "minPool": 2,
+    "provider": "Johns Hopkins University",
     "categories": [
-      "language-model"
+      "nlp",
+      "multilingual"
     ],
     "releaseDate": "2025"
   },
@@ -2867,6 +3206,18 @@
     "releaseDate": "2025-01-20"
   },
   {
+    "id": "qwen2-5-vl-72b-instruct",
+    "kind": "model",
+    "name": "Qwen2.5-VL 72B Instruct",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "releaseDate": "2025-01-26"
+  },
+  {
     "id": "qwen2-5-vl-7b",
     "kind": "model",
     "name": "Qwen2.5-VL 7B",
@@ -2892,6 +3243,91 @@
     "releaseDate": "2025-01-28"
   },
   {
+    "id": "mistral-small-3",
+    "kind": "model",
+    "name": "Mistral Small 3",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2025-01-30"
+  },
+  {
+    "id": "o3-mini",
+    "kind": "model",
+    "name": "o3-mini",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2025-01-31"
+  },
+  {
+    "id": "grok-3",
+    "kind": "model",
+    "name": "Grok 3",
+    "minPool": 0,
+    "provider": "xAI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2025-02-17"
+  },
+  {
+    "id": "grok-3-mini",
+    "kind": "model",
+    "name": "Grok 3 Mini",
+    "minPool": 1,
+    "provider": "xAI",
+    "categories": [
+      "language-model",
+      "reasoning"
+    ],
+    "releaseDate": "2025-02-17"
+  },
+  {
+    "id": "mistral-saba",
+    "kind": "model",
+    "name": "Mistral Saba",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multilingual"
+    ],
+    "releaseDate": "2025-02-17"
+  },
+  {
+    "id": "yolov12",
+    "kind": "model",
+    "name": "YOLOv12",
+    "minPool": 1,
+    "provider": "University at Buffalo, SUNY / UCAS",
+    "categories": [
+      "computer-vision",
+      "object-detection"
+    ],
+    "releaseDate": "2025-02-18"
+  },
+  {
+    "id": "siglip-2-base-patch16-224",
+    "kind": "model",
+    "name": "SigLIP 2 Base Patch16-224",
+    "minPool": 2,
+    "provider": "Google",
+    "categories": [
+      "computer-vision",
+      "multimodal",
+      "embedding",
+      "multilingual"
+    ],
+    "releaseDate": "2025-02-20"
+  },
+  {
     "id": "claude-3-7-sonnet",
     "kind": "model",
     "name": "Claude 3.7 Sonnet",
@@ -2915,6 +3351,69 @@
       "multimodal"
     ],
     "releaseDate": "2025-02-26"
+  },
+  {
+    "id": "gpt-4-5",
+    "kind": "model",
+    "name": "GPT-4.5",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "releaseDate": "2025-02-27"
+  },
+  {
+    "id": "neobert",
+    "kind": "model",
+    "name": "NeoBERT",
+    "minPool": 2,
+    "provider": "Chandar Research Lab / Mila",
+    "categories": [
+      "nlp",
+      "embedding"
+    ],
+    "releaseDate": "2025-02-28"
+  },
+  {
+    "id": "aya-vision-32b",
+    "kind": "model",
+    "name": "Aya Vision 32B",
+    "minPool": 2,
+    "provider": "Cohere",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "multilingual"
+    ],
+    "releaseDate": "2025-03-04"
+  },
+  {
+    "id": "aya-vision-8b",
+    "kind": "model",
+    "name": "Aya Vision 8B",
+    "minPool": 2,
+    "provider": "Cohere",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "multilingual"
+    ],
+    "releaseDate": "2025-03-04"
+  },
+  {
+    "id": "qwq-32b",
+    "kind": "model",
+    "name": "QwQ-32B",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2025-03-05"
   },
   {
     "id": "gemma-3-27b",
@@ -2979,6 +3478,18 @@
     "releaseDate": "2025-03-25"
   },
   {
+    "id": "qwen2-5-omni-7b",
+    "kind": "model",
+    "name": "Qwen2.5-Omni 7B",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "releaseDate": "2025-03-26"
+  },
+  {
     "id": "llama-4-maverick",
     "kind": "model",
     "name": "Llama 4 Maverick",
@@ -2991,6 +3502,18 @@
     "releaseDate": "2025-04-05"
   },
   {
+    "id": "kimi-vl-a3b-instruct",
+    "kind": "model",
+    "name": "Kimi-VL-A3B-Instruct",
+    "minPool": 2,
+    "provider": "Moonshot AI",
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "releaseDate": "2025-04-10"
+  },
+  {
     "id": "gpt-4-1",
     "kind": "model",
     "name": "GPT-4.1",
@@ -2998,6 +3521,32 @@
     "provider": "OpenAI",
     "categories": [
       "language-model",
+      "coding"
+    ],
+    "releaseDate": "2025-04-14"
+  },
+  {
+    "id": "gpt-4-1-mini",
+    "kind": "model",
+    "name": "GPT-4.1 mini",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding"
+    ],
+    "releaseDate": "2025-04-14"
+  },
+  {
+    "id": "gpt-4-1-nano",
+    "kind": "model",
+    "name": "GPT-4.1 nano",
+    "minPool": 2,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model",
+      "multimodal",
       "coding"
     ],
     "releaseDate": "2025-04-14"
@@ -3054,6 +3603,20 @@
     "releaseDate": "2025-04-17"
   },
   {
+    "id": "qwen3-235b-a22b",
+    "kind": "model",
+    "name": "Qwen3 235B-A22B",
+    "minPool": 0,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "reasoning",
+      "coding",
+      "multilingual"
+    ],
+    "releaseDate": "2025-04-29"
+  },
+  {
     "id": "qwen3-30b-a3b",
     "kind": "model",
     "name": "Qwen3 30B-A3B",
@@ -3103,6 +3666,18 @@
     "releaseDate": "2025-05-07"
   },
   {
+    "id": "devstral-small",
+    "kind": "model",
+    "name": "Devstral Small",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "releaseDate": "2025-05-21"
+  },
+  {
     "id": "claude-opus-4",
     "kind": "model",
     "name": "Claude Opus 4",
@@ -3129,6 +3704,132 @@
     "releaseDate": "2025-05-22"
   },
   {
+    "id": "qwen3-embedding-0-6b",
+    "kind": "model",
+    "name": "Qwen3-Embedding 0.6B",
+    "minPool": 1,
+    "provider": "Alibaba Cloud (Qwen)",
+    "categories": [
+      "nlp",
+      "embedding",
+      "multilingual"
+    ],
+    "releaseDate": "2025-06-05"
+  },
+  {
+    "id": "magistral-medium",
+    "kind": "model",
+    "name": "Magistral Medium",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "reasoning"
+    ],
+    "releaseDate": "2025-06-10"
+  },
+  {
+    "id": "magistral-small",
+    "kind": "model",
+    "name": "Magistral Small",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "reasoning"
+    ],
+    "releaseDate": "2025-06-10"
+  },
+  {
+    "id": "o3-pro",
+    "kind": "model",
+    "name": "o3-pro",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2025-06-10"
+  },
+  {
+    "id": "kimi-dev-72b",
+    "kind": "model",
+    "name": "Kimi-Dev-72B",
+    "minPool": 2,
+    "provider": "Moonshot AI",
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "releaseDate": "2025-06-16"
+  },
+  {
+    "id": "gemini-2-5-flash-lite",
+    "kind": "model",
+    "name": "Gemini 2.5 Flash-Lite",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2025-06-17"
+  },
+  {
+    "id": "mistral-small-3-2",
+    "kind": "model",
+    "name": "Mistral Small 3.2",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding"
+    ],
+    "releaseDate": "2025-06-20"
+  },
+  {
+    "id": "gemma-3n-e4b-it",
+    "kind": "model",
+    "name": "Gemma 3n E4B IT",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "releaseDate": "2025-06-26"
+  },
+  {
+    "id": "grok-4",
+    "kind": "model",
+    "name": "Grok 4",
+    "minPool": 0,
+    "provider": "xAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2025-07-09"
+  },
+  {
+    "id": "devstral-medium",
+    "kind": "model",
+    "name": "Devstral Medium",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "releaseDate": "2025-07-10"
+  },
+  {
     "id": "kimi-k2-instruct",
     "kind": "model",
     "name": "Kimi K2",
@@ -3139,6 +3840,32 @@
       "coding"
     ],
     "releaseDate": "2025-07-11"
+  },
+  {
+    "id": "voxtral-mini",
+    "kind": "model",
+    "name": "Voxtral Mini",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "multilingual"
+    ],
+    "releaseDate": "2025-07-15"
+  },
+  {
+    "id": "voxtral-small",
+    "kind": "model",
+    "name": "Voxtral Small",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "multilingual"
+    ],
+    "releaseDate": "2025-07-15"
   },
   {
     "id": "pllum-12b-nc-250715",
@@ -3152,6 +3879,80 @@
       "multilingual"
     ],
     "releaseDate": "2025-07-16"
+  },
+  {
+    "id": "openai-imo-2025-gold",
+    "kind": "event",
+    "name": "OpenAI experimental model claims IMO gold-medal score",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2025-07-19",
+    "yearAnnotation": "Scored 35/42 on IMO 2025 problems as graded by three former medalists, not by official IMO coordinators",
+    "sourceUrl": "https://simonwillison.net/2025/Jul/19/openai-gold-medal-math-olympiad/"
+  },
+  {
+    "id": "deepmind-imo-2025-gold",
+    "kind": "event",
+    "name": "Gemini Deep Think officially achieves IMO gold-medal standard",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2025-07-21",
+    "yearAnnotation": "Solved 5 of 6 IMO 2025 problems in natural language within the time limit; results were certified by IMO coordinators",
+    "sourceUrl": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+  },
+  {
+    "id": "qwen3-coder-480b-a35b",
+    "kind": "model",
+    "name": "Qwen3-Coder 480B-A35B",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "releaseDate": "2025-07-22"
+  },
+  {
+    "id": "codestral-25-08",
+    "kind": "model",
+    "name": "Codestral 25.08",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "releaseDate": "2025-07-30"
+  },
+  {
+    "id": "command-a-vision",
+    "kind": "model",
+    "name": "Command A Vision",
+    "minPool": 1,
+    "provider": "Cohere",
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "releaseDate": "2025-07-31"
+  },
+  {
+    "id": "qwen3-coder-30b-a3b",
+    "kind": "model",
+    "name": "Qwen3-Coder 30B-A3B",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "releaseDate": "2025-07-31"
   },
   {
     "id": "claude-opus-4-1",
@@ -3244,6 +4045,70 @@
     "releaseDate": "2025-08-07"
   },
   {
+    "id": "mistral-medium-3-1",
+    "kind": "model",
+    "name": "Mistral Medium 3.1",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding"
+    ],
+    "releaseDate": "2025-08-12"
+  },
+  {
+    "id": "dinov3",
+    "kind": "model",
+    "name": "DINOv3",
+    "minPool": 1,
+    "provider": "Meta",
+    "categories": [
+      "computer-vision",
+      "image-classification",
+      "embedding"
+    ],
+    "releaseDate": "2025-08-14"
+  },
+  {
+    "id": "command-a-reasoning",
+    "kind": "model",
+    "name": "Command A Reasoning",
+    "minPool": 1,
+    "provider": "Cohere",
+    "categories": [
+      "language-model",
+      "reasoning",
+      "multilingual"
+    ],
+    "releaseDate": "2025-08-21"
+  },
+  {
+    "id": "command-a-translate",
+    "kind": "model",
+    "name": "Command A Translate",
+    "minPool": 2,
+    "provider": "Cohere",
+    "categories": [
+      "language-model",
+      "multilingual"
+    ],
+    "releaseDate": "2025-08-28"
+  },
+  {
+    "id": "grok-code-fast-1",
+    "kind": "model",
+    "name": "Grok Code Fast 1",
+    "minPool": 1,
+    "provider": "xAI",
+    "categories": [
+      "language-model",
+      "coding",
+      "reasoning"
+    ],
+    "releaseDate": "2025-08-28"
+  },
+  {
     "id": "embeddinggemma-300m",
     "kind": "model",
     "name": "EmbeddingGemma 300M",
@@ -3255,6 +4120,83 @@
       "multilingual"
     ],
     "releaseDate": "2025-09-04"
+  },
+  {
+    "id": "qwen3-max",
+    "kind": "model",
+    "name": "Qwen3-Max",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "coding",
+      "multilingual"
+    ],
+    "releaseDate": "2025-09-05"
+  },
+  {
+    "id": "qwen3-next-80b-a3b",
+    "kind": "model",
+    "name": "Qwen3-Next 80B-A3B",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "reasoning"
+    ],
+    "releaseDate": "2025-09-10"
+  },
+  {
+    "id": "gpt-5-codex",
+    "kind": "model",
+    "name": "GPT-5-Codex",
+    "minPool": 2,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2025-09-15"
+  },
+  {
+    "id": "grok-4-fast",
+    "kind": "model",
+    "name": "Grok 4 Fast",
+    "minPool": 1,
+    "provider": "xAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2025-09-19"
+  },
+  {
+    "id": "qwen3-omni-30b-a3b",
+    "kind": "model",
+    "name": "Qwen3-Omni 30B-A3B",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "releaseDate": "2025-09-22"
+  },
+  {
+    "id": "qwen3-vl-235b-a22b",
+    "kind": "model",
+    "name": "Qwen3-VL 235B-A22B",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2025-09-23"
   },
   {
     "id": "claude-sonnet-4-5",
@@ -3285,6 +4227,17 @@
     "releaseDate": "2025-10-15"
   },
   {
+    "id": "kimi-linear-48b-a3b-instruct",
+    "kind": "model",
+    "name": "Kimi Linear 48B A3B",
+    "minPool": 2,
+    "provider": "Moonshot AI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2025-10-30"
+  },
+  {
     "id": "kimi-k2-thinking",
     "kind": "model",
     "name": "Kimi K2 Thinking",
@@ -3296,6 +4249,70 @@
       "coding"
     ],
     "releaseDate": "2025-11-06"
+  },
+  {
+    "id": "gpt-5-1",
+    "kind": "model",
+    "name": "GPT-5.1",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2025-11-12"
+  },
+  {
+    "id": "grok-4-1",
+    "kind": "model",
+    "name": "Grok 4.1",
+    "minPool": 0,
+    "provider": "xAI",
+    "categories": [
+      "language-model",
+      "reasoning"
+    ],
+    "releaseDate": "2025-11-17"
+  },
+  {
+    "id": "gemini-3-pro",
+    "kind": "model",
+    "name": "Gemini 3 Pro",
+    "minPool": 0,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2025-11-18"
+  },
+  {
+    "id": "grok-4-1-fast",
+    "kind": "model",
+    "name": "Grok 4.1 Fast",
+    "minPool": 1,
+    "provider": "xAI",
+    "categories": [
+      "language-model",
+      "reasoning"
+    ],
+    "releaseDate": "2025-11-19"
+  },
+  {
+    "id": "sam-3",
+    "kind": "model",
+    "name": "Segment Anything 3",
+    "minPool": 1,
+    "provider": "Meta",
+    "categories": [
+      "computer-vision",
+      "segmentation",
+      "video"
+    ],
+    "releaseDate": "2025-11-19"
   },
   {
     "id": "claude-opus-4-5",
@@ -3312,6 +4329,134 @@
     "releaseDate": "2025-11-24"
   },
   {
+    "id": "ministral-3-14b",
+    "kind": "model",
+    "name": "Ministral 3 14B",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2025-12-02"
+  },
+  {
+    "id": "ministral-3-3b",
+    "kind": "model",
+    "name": "Ministral 3 3B",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2025-12-02"
+  },
+  {
+    "id": "ministral-3-8b",
+    "kind": "model",
+    "name": "Ministral 3 8B",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2025-12-02"
+  },
+  {
+    "id": "mistral-large-3",
+    "kind": "model",
+    "name": "Mistral Large 3",
+    "minPool": 0,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding"
+    ],
+    "releaseDate": "2025-12-02"
+  },
+  {
+    "id": "devstral-2",
+    "kind": "model",
+    "name": "Devstral 2",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "releaseDate": "2025-12-09"
+  },
+  {
+    "id": "devstral-small-2",
+    "kind": "model",
+    "name": "Devstral Small 2",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding"
+    ],
+    "releaseDate": "2025-12-09"
+  },
+  {
+    "id": "gpt-5-2",
+    "kind": "model",
+    "name": "GPT-5.2",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2025-12-11"
+  },
+  {
+    "id": "mistral-small-creative",
+    "kind": "model",
+    "name": "Mistral Small Creative",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2025-12-16"
+  },
+  {
+    "id": "gemini-3-flash",
+    "kind": "model",
+    "name": "Gemini 3 Flash",
+    "minPool": 0,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2025-12-17"
+  },
+  {
+    "id": "qwen3-max-thinking",
+    "kind": "model",
+    "name": "Qwen3-Max-Thinking",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-01-26"
+  },
+  {
     "id": "kimi-k2-5",
     "kind": "model",
     "name": "Kimi K2.5",
@@ -3324,6 +4469,18 @@
       "coding"
     ],
     "releaseDate": "2026-01-27"
+  },
+  {
+    "id": "qwen3-coder-next",
+    "kind": "model",
+    "name": "Qwen3-Coder-Next",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "releaseDate": "2026-01-30"
   },
   {
     "id": "claude-opus-4-6",
@@ -3340,6 +4497,36 @@
     "releaseDate": "2026-02-05"
   },
   {
+    "id": "qwen3-5-397b-a17b",
+    "kind": "model",
+    "name": "Qwen3.5 397B-A17B",
+    "minPool": 0,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "multilingual",
+      "coding"
+    ],
+    "releaseDate": "2026-02-16"
+  },
+  {
+    "id": "qwen3-5-plus",
+    "kind": "model",
+    "name": "Qwen3.5-Plus",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "multilingual",
+      "coding"
+    ],
+    "releaseDate": "2026-02-16"
+  },
+  {
     "id": "claude-sonnet-4-6",
     "kind": "model",
     "name": "Claude Sonnet 4.6",
@@ -3354,6 +4541,109 @@
     "releaseDate": "2026-02-17"
   },
   {
+    "id": "grok-4-20",
+    "kind": "model",
+    "name": "Grok 4.20",
+    "minPool": 1,
+    "provider": "xAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-02-17"
+  },
+  {
+    "id": "tiny-aya-global",
+    "kind": "model",
+    "name": "Tiny Aya Global",
+    "minPool": 2,
+    "provider": "Cohere",
+    "categories": [
+      "language-model",
+      "multilingual"
+    ],
+    "releaseDate": "2026-02-17"
+  },
+  {
+    "id": "gemini-3-1-pro",
+    "kind": "model",
+    "name": "Gemini 3.1 Pro",
+    "minPool": 0,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-02-19"
+  },
+  {
+    "id": "qwen3-5-122b-a10b",
+    "kind": "model",
+    "name": "Qwen3.5 122B-A10B",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-02-24"
+  },
+  {
+    "id": "qwen3-5-27b",
+    "kind": "model",
+    "name": "Qwen3.5 27B",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-02-24"
+  },
+  {
+    "id": "qwen3-5-35b-a3b",
+    "kind": "model",
+    "name": "Qwen3.5 35B-A3B",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-02-24"
+  },
+  {
+    "id": "qwen3-5-9b",
+    "kind": "model",
+    "name": "Qwen3.5 9B",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-02-27"
+  },
+  {
+    "id": "gemini-3-1-flash-lite",
+    "kind": "model",
+    "name": "Gemini 3.1 Flash-Lite",
+    "minPool": 2,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-03-03"
+  },
+  {
     "id": "gpt-5-4",
     "kind": "model",
     "name": "GPT-5.4",
@@ -3364,6 +4654,33 @@
       "coding"
     ],
     "releaseDate": "2026-03-05"
+  },
+  {
+    "id": "leanstral",
+    "kind": "model",
+    "name": "Leanstral",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "coding",
+      "reasoning"
+    ],
+    "releaseDate": "2026-03-16"
+  },
+  {
+    "id": "mistral-small-4",
+    "kind": "model",
+    "name": "Mistral Small 4",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding",
+      "reasoning"
+    ],
+    "releaseDate": "2026-03-16"
   },
   {
     "id": "gpt-5-4-mini",
@@ -3390,6 +4707,86 @@
     "releaseDate": "2026-03-17"
   },
   {
+    "id": "gemma-4-26b-a4b",
+    "kind": "model",
+    "name": "Gemma 4 26B A4B",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-04-02"
+  },
+  {
+    "id": "gemma-4-31b",
+    "kind": "model",
+    "name": "Gemma 4 31B",
+    "minPool": 0,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-04-02"
+  },
+  {
+    "id": "gemma-4-e2b",
+    "kind": "model",
+    "name": "Gemma 4 E2B",
+    "minPool": 2,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-04-02"
+  },
+  {
+    "id": "gemma-4-e4b",
+    "kind": "model",
+    "name": "Gemma 4 E4B",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-04-02"
+  },
+  {
+    "id": "qwen3-6-plus",
+    "kind": "model",
+    "name": "Qwen3.6-Plus",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-04-02"
+  },
+  {
+    "id": "qwen3-6-35b-a3b",
+    "kind": "model",
+    "name": "Qwen3.6 35B-A3B",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-04-15"
+  },
+  {
     "id": "claude-opus-4-7",
     "kind": "model",
     "name": "Claude Opus 4.7",
@@ -3402,6 +4799,19 @@
       "coding"
     ],
     "releaseDate": "2026-04-16"
+  },
+  {
+    "id": "grok-4-3",
+    "kind": "model",
+    "name": "Grok 4.3",
+    "minPool": 1,
+    "provider": "xAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-04-17"
   },
   {
     "id": "kimi-k2-6",
@@ -3418,6 +4828,20 @@
     "releaseDate": "2026-04-20"
   },
   {
+    "id": "qwen3-6-27b",
+    "kind": "model",
+    "name": "Qwen3.6 27B",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-04-21"
+  },
+  {
     "id": "gpt-5-5",
     "kind": "model",
     "name": "GPT-5.5",
@@ -3430,6 +4854,20 @@
     "releaseDate": "2026-04-23"
   },
   {
+    "id": "mistral-medium-3-5",
+    "kind": "model",
+    "name": "Mistral Medium 3.5",
+    "minPool": 0,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding",
+      "reasoning"
+    ],
+    "releaseDate": "2026-04-28"
+  },
+  {
     "id": "granite-4-1-8b",
     "kind": "model",
     "name": "Granite 4.1 8B",
@@ -3440,6 +4878,60 @@
       "coding"
     ],
     "releaseDate": "2026-04-29"
+  },
+  {
+    "id": "gemini-3-5-flash",
+    "kind": "model",
+    "name": "Gemini 3.5 Flash",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-05-19"
+  },
+  {
+    "id": "command-a-plus",
+    "kind": "model",
+    "name": "Command A+",
+    "minPool": 0,
+    "provider": "Cohere",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "multilingual"
+    ],
+    "releaseDate": "2026-05-20"
+  },
+  {
+    "id": "qwen3-7-max",
+    "kind": "model",
+    "name": "Qwen3.7-Max",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-05-20"
+  },
+  {
+    "id": "qwen3-7-plus",
+    "kind": "model",
+    "name": "Qwen3.7-Plus",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-05-26"
   },
   {
     "id": "claude-opus-4-8",
@@ -3456,6 +4948,19 @@
     "releaseDate": "2026-05-28"
   },
   {
+    "id": "gemma-4-12b-unified",
+    "kind": "model",
+    "name": "Gemma 4 12B Unified",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-06-03"
+  },
+  {
     "id": "claude-fable-5",
     "kind": "model",
     "name": "Claude Fable 5",
@@ -3465,6 +4970,32 @@
       "language-model",
       "multimodal",
       "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-06-09"
+  },
+  {
+    "id": "claude-mythos-5",
+    "kind": "model",
+    "name": "Claude Mythos 5",
+    "minPool": 1,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-06-09"
+  },
+  {
+    "id": "north-mini-code",
+    "kind": "model",
+    "name": "North Mini Code",
+    "minPool": 1,
+    "provider": "Cohere",
+    "categories": [
+      "language-model",
       "coding"
     ],
     "releaseDate": "2026-06-09"
@@ -3496,6 +5027,32 @@
       "coding"
     ],
     "releaseDate": "2026-06-30"
+  },
+  {
+    "id": "leanstral-1-5",
+    "kind": "model",
+    "name": "Leanstral 1.5",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "coding",
+      "reasoning"
+    ],
+    "releaseDate": "2026-06-30"
+  },
+  {
+    "id": "grok-4-5",
+    "kind": "model",
+    "name": "Grok 4.5",
+    "minPool": 0,
+    "provider": "xAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-07-08"
   },
   {
     "id": "gpt-5-6-luna",
@@ -3554,6 +5111,45 @@
     "releaseDate": "2026-07-16"
   },
   {
+    "id": "alpoge-claude-jacobian-counterexample",
+    "kind": "event",
+    "name": "Jacobian conjecture refuted in dimension three with Claude",
+    "minPool": 2,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-07-19",
+    "yearAnnotation": "Levent Alpöge announced an explicit three-dimensional counterexample found with Claude Fable; the two-dimensional case remains open",
+    "sourceUrl": "https://arxiv.org/abs/2608.00222"
+  },
+  {
+    "id": "gemini-3-5-flash-lite",
+    "kind": "model",
+    "name": "Gemini 3.5 Flash-Lite",
+    "minPool": 2,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-07-21"
+  },
+  {
+    "id": "gemini-3-6-flash",
+    "kind": "model",
+    "name": "Gemini 3.6 Flash",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-07-21"
+  },
+  {
     "id": "claude-opus-5",
     "kind": "model",
     "name": "Claude Opus 5",
@@ -3581,6 +5177,34 @@
     "releaseDate": "2026-07-31"
   },
   {
+    "id": "qwen3-8-max",
+    "kind": "model",
+    "name": "Qwen3.8-Max",
+    "minPool": 0,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-08-03"
+  },
+  {
+    "id": "qwen3-8-27b",
+    "kind": "model",
+    "name": "Qwen3.8 27B",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-08-05"
+  },
+  {
     "id": "gpt-5-6-cyber",
     "kind": "model",
     "name": "GPT-5.6 Cyber",
@@ -3593,6 +5217,58 @@
       "coding"
     ],
     "releaseDate": "2026-08-07"
+  },
+  {
+    "id": "qwen3-8-2-4t-a95b",
+    "kind": "model",
+    "name": "Qwen3.8 2.4T-A95B",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-08-08"
+  },
+  {
+    "id": "grok-4-6",
+    "kind": "model",
+    "name": "Grok 4.6",
+    "minPool": 0,
+    "provider": "xAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-08-12"
+  },
+  {
+    "id": "gemini-3-7-flash",
+    "kind": "model",
+    "name": "Gemini 3.7 Flash",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-08-13"
+  },
+  {
+    "id": "qwen3-8-flash-next",
+    "kind": "model",
+    "name": "Qwen3.8-Flash-Next",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-08-24"
   },
   {
     "id": "claude-fable-5-1",
@@ -3609,6 +5285,33 @@
     "releaseDate": "2026-09-01"
   },
   {
+    "id": "claude-mythos-5-1",
+    "kind": "model",
+    "name": "Claude Mythos 5.1",
+    "minPool": 2,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-09-01"
+  },
+  {
+    "id": "gemini-3-8-flash",
+    "kind": "model",
+    "name": "Gemini 3.8 Flash",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-09-02"
+  },
+  {
     "id": "gpt-6-astra",
     "kind": "model",
     "name": "GPT-6 Astra",
@@ -3621,6 +5324,57 @@
       "coding"
     ],
     "releaseDate": "2026-09-03"
+  },
+  {
+    "id": "claude-formalizes-fermats-last-theorem",
+    "kind": "event",
+    "name": "Claude completes a Lean proof of Fermat's Last Theorem",
+    "minPool": 1,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-09-04",
+    "yearAnnotation": "About 13 million lines of Lean written largely autonomously over 11 days, following a simplified version of Wiles's proof",
+    "sourceUrl": "https://www.anthropic.com/research/formalizing-fermats-last-theorem"
+  },
+  {
+    "id": "openai-navier-stokes-forced-blowup",
+    "kind": "event",
+    "name": "OpenAI claims a forced Navier–Stokes blow-up proof",
+    "minPool": 0,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-09-08",
+    "yearAnnotation": "Covers the externally forced case (Clay statements C and D), not the unforced problem; OpenAI said it would not claim the prize",
+    "sourceUrl": "https://openai.com/index/navier-stokes-solution/"
+  },
+  {
+    "id": "north-small-translate",
+    "kind": "model",
+    "name": "North Small Translate",
+    "minPool": 2,
+    "provider": "Cohere",
+    "categories": [
+      "language-model",
+      "multilingual"
+    ],
+    "releaseDate": "2026-09-10"
+  },
+  {
+    "id": "grok-4-7",
+    "kind": "model",
+    "name": "Grok 4.7",
+    "minPool": 0,
+    "provider": "xAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-09-21"
   },
   {
     "id": "claude-opus-5-5",
@@ -3691,5 +5445,290 @@
       "coding"
     ],
     "releaseDate": "2026-09-29"
+  },
+  {
+    "id": "gemini-4-argon",
+    "kind": "model",
+    "name": "Gemini 4 Argon",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-09-30"
+  },
+  {
+    "id": "mistral-large-4",
+    "kind": "model",
+    "name": "Mistral Large 4",
+    "minPool": 0,
+    "provider": "Mistral AI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding",
+      "reasoning"
+    ],
+    "releaseDate": "2026-10-06"
+  },
+  {
+    "id": "openai-722-math-manuscripts",
+    "kind": "event",
+    "name": "OpenAI publishes 722 AI-generated math manuscripts",
+    "minPool": 2,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-10-06",
+    "yearAnnotation": "Three of the manuscripts were withdrawn the next day after a shared sign error invalidated their construction",
+    "sourceUrl": "https://tech-insider.org/openai-withdraws-3-math-papers-722-dump-2026/"
+  },
+  {
+    "id": "claude-haiku-5-5",
+    "kind": "model",
+    "name": "Claude Haiku 5.5",
+    "minPool": 1,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-10-07"
+  },
+  {
+    "id": "kimi-k3-1-pro",
+    "kind": "model",
+    "name": "Kimi K3.1 Pro",
+    "minPool": 0,
+    "provider": "Moonshot AI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-10-23"
+  },
+  {
+    "id": "gpt-6-1-terra",
+    "kind": "model",
+    "name": "GPT-6.1 Terra",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-10-26"
+  },
+  {
+    "id": "openai-yang-mills-existence",
+    "kind": "event",
+    "name": "OpenAI announces a pure Yang–Mills existence proof",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-10-26",
+    "yearAnnotation": "Covers only the existence half of the Yang–Mills Millennium problem; the mass gap remains open",
+    "sourceUrl": "https://openai.com/index/building-scientific-understanding-with-academic-communities/"
+  },
+  {
+    "id": "gemini-4-carbon",
+    "kind": "model",
+    "name": "Gemini 4 Carbon",
+    "minPool": 0,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-10-28"
+  },
+  {
+    "id": "gpt-6-cyber",
+    "kind": "model",
+    "name": "GPT-6 Cyber",
+    "minPool": 2,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-11-05"
+  },
+  {
+    "id": "nvidia-ceo-admits-affair-investigation",
+    "kind": "event",
+    "name": "NVIDIA CEO Jensen Huang admits affair as board opens investigation",
+    "minPool": 1,
+    "provider": "NVIDIA",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-11-08",
+    "yearAnnotation": "Huang told employees he was unfaithful to his wife; the board opened an independent probe into reports he was targeted by a foreign intelligence effort, which is unconfirmed",
+    "sourceUrl": "https://abc7news.com/20024740/"
+  },
+  {
+    "id": "claude-fable-5-2",
+    "kind": "model",
+    "name": "Claude Fable 5.2",
+    "minPool": 0,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-11-09"
+  },
+  {
+    "id": "claude-mythos-5-2",
+    "kind": "model",
+    "name": "Claude Mythos 5.2",
+    "minPool": 2,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-11-09"
+  },
+  {
+    "id": "gemini-4-hydrogen",
+    "kind": "model",
+    "name": "Gemini 4 Hydrogen",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-11-12"
+  },
+  {
+    "id": "qwen4-max",
+    "kind": "model",
+    "name": "Qwen4-Max",
+    "minPool": 0,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-11-16"
+  },
+  {
+    "id": "gpt-6-2-astra",
+    "kind": "model",
+    "name": "GPT-6.2 Astra",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-11-17"
+  },
+  {
+    "id": "gpt-6-2-sol",
+    "kind": "model",
+    "name": "GPT-6.2 Sol",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-11-17"
+  },
+  {
+    "id": "gemini-4-neon",
+    "kind": "model",
+    "name": "Gemini 4 Neon",
+    "minPool": 1,
+    "provider": "Google",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "releaseDate": "2026-11-18"
+  },
+  {
+    "id": "alpoge-claude-riemann-hypothesis",
+    "kind": "event",
+    "name": "Riemann Hypothesis proved in Lean by Levent Alpöge with Claude",
+    "minPool": 0,
+    "provider": "Anthropic",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-11-20",
+    "yearAnnotation": "A roughly 17-million-line Lean proof, certified by the Lean FRO and Mathlib Initiative on November 21; no human-readable proof accompanied it",
+    "sourceUrl": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+  },
+  {
+    "id": "openai-smooth-4d-poincare-disproof",
+    "kind": "event",
+    "name": "OpenAI claims a disproof of the smooth 4D Poincaré conjecture",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model"
+    ],
+    "releaseDate": "2026-12-04",
+    "yearAnnotation": "The Lean proof checks only the existence of an exotic four-sphere; outside verification of the manuscripts was still pending",
+    "sourceUrl": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof"
+  },
+  {
+    "id": "qwen4-35b-a3b",
+    "kind": "model",
+    "name": "Qwen4 35B-A3B",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-12-04"
+  },
+  {
+    "id": "gpt-6-3-astra",
+    "kind": "model",
+    "name": "GPT-6.3 Astra",
+    "minPool": 0,
+    "provider": "OpenAI",
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "releaseDate": "2026-12-11"
   }
 ]

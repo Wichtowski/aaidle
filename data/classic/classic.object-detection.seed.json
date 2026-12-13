@@ -673,5 +673,105 @@
         "realTimeCapable": true
       }
     }
+  },
+  {
+    "id": "yolov12",
+    "name": "YOLOv12",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 1,
+    "provider": "University at Buffalo, SUNY / UCAS",
+    "family": ["YOLO", "v12"],
+    "aliases": ["YOLO v12", "YOLO12"],
+    "categories": ["computer-vision", "object-detection"],
+    "inputModalities": ["image"],
+    "outputModalities": ["bounding-boxes", "labels"],
+    "useCases": ["object-detection", "vision", "real-time-inference"],
+    "weightAvailability": "open",
+    "country": "United States / China",
+    "releaseDate": "2025-02-18",
+    "categoryDetails": {
+      "object-detection": {
+        "detectionTypes": ["object-detection"],
+        "architecture": ["yolo", "attention"],
+        "trainingDatasets": ["coco"],
+        "realTimeCapable": true
+      }
+    }
+  },
+  {
+    "id": "yolov9",
+    "name": "YOLOv9",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 1,
+    "provider": "Academia Sinica",
+    "family": ["YOLO", "v9"],
+    "aliases": ["YOLO v9", "YOLOv9 GELAN"],
+    "categories": ["computer-vision", "object-detection"],
+    "inputModalities": ["image"],
+    "outputModalities": ["bounding-boxes", "labels"],
+    "useCases": ["object-detection", "vision", "real-time-inference"],
+    "weightAvailability": "open",
+    "country": "Taiwan",
+    "releaseDate": "2024-02-21",
+    "categoryDetails": {
+      "object-detection": {
+        "detectionTypes": ["object-detection"],
+        "architecture": ["yolo", "gelan"],
+        "trainingDatasets": ["coco"],
+        "realTimeCapable": true
+      }
+    }
+  },
+  {
+    "id": "d-fine",
+    "name": "D-FINE",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 2,
+    "provider": "University of Science and Technology of China",
+    "family": ["D-FINE", "DETR"],
+    "aliases": ["DFINE", "D FINE"],
+    "categories": ["computer-vision", "object-detection"],
+    "inputModalities": ["image"],
+    "outputModalities": ["bounding-boxes", "labels"],
+    "useCases": ["object-detection", "vision", "real-time-inference"],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2024-10-18",
+    "categoryDetails": {
+      "object-detection": {
+        "detectionTypes": ["object-detection"],
+        "architecture": ["d-fine", "rt-detr", "detr"],
+        "trainingDatasets": ["coco-2017", "objects365"],
+        "realTimeCapable": true
+      }
+    }
+  },
+  {
+    "id": "yolox",
+    "name": "YOLOX",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 2,
+    "provider": "Megvii",
+    "family": ["YOLO", "X"],
+    "aliases": ["YOLO X"],
+    "categories": ["computer-vision", "object-detection"],
+    "inputModalities": ["image"],
+    "outputModalities": ["bounding-boxes", "labels"],
+    "useCases": ["object-detection", "vision", "real-time-inference"],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2021-07-18",
+    "categoryDetails": {
+      "object-detection": {
+        "detectionTypes": ["object-detection"],
+        "architecture": ["yolo"],
+        "trainingDatasets": ["coco"],
+        "realTimeCapable": true
+      }
+    }
   }
 ]

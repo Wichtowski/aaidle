@@ -1051,5 +1051,140 @@
     "useCases": ["label-sequence"],
     "weightAvailability": "not-applicable",
     "yearAnnotation": "Lafferty, McCallum and Pereira introduced Conditional Random Fields in their ICML 2001 paper; sklearn-crfsuite provides a scikit-learn-compatible estimator, but CRFs are not implemented in scikit-learn itself."
+  },
+  {
+    "aliases": ["Extremely Randomized Trees", "ExtraTrees"],
+    "categories": ["classical-ml"],
+    "categoryDetails": {
+      "classical-ml": {
+        "algorithmTypes": ["random-forest", "decision-tree"],
+        "featureTypes": ["tabular"],
+        "frameworks": ["scikit-learn"],
+        "learningParadigms": ["supervised"],
+        "objectives": ["classification", "regression"]
+      }
+    },
+    "country": "Belgium",
+    "entityType": "algorithm",
+    "family": ["Tree Ensembles", "Extra", "Trees"],
+    "id": "extra-trees",
+    "inputModalities": ["tabular-data"],
+    "minPool": 2,
+    "modelClass": "classical_ml",
+    "name": "Extra Trees",
+    "outputModalities": ["predictions"],
+    "provider": "Pierre Geurts, Damien Ernst, Louis Wehenkel",
+    "releaseDate": "2006",
+    "useCases": ["classification", "regression", "feature-importance"],
+    "weightAvailability": "not-applicable",
+    "yearAnnotation": "Geurts, Ernst and Wehenkel published Extremely Randomized Trees online on March 2, 2006 (Machine Learning 63, April 2006) at the University of Liege, Belgium; a 2003 technical report preceded it."
+  },
+  {
+    "aliases": ["Bootstrap Aggregating", "Bagging Predictors"],
+    "categories": ["classical-ml"],
+    "categoryDetails": {
+      "classical-ml": {
+        "algorithmTypes": ["classification", "regression"],
+        "featureTypes": ["tabular"],
+        "frameworks": ["scikit-learn"],
+        "learningParadigms": ["supervised"],
+        "objectives": ["classification", "regression"]
+      }
+    },
+    "country": "United States",
+    "entityType": "algorithm",
+    "family": ["Tree Ensembles", "Bagging"],
+    "id": "bagging",
+    "inputModalities": ["tabular-data"],
+    "minPool": 1,
+    "modelClass": "classical_ml",
+    "name": "Bagging",
+    "outputModalities": ["predictions"],
+    "provider": "Leo Breiman",
+    "releaseDate": "1996",
+    "useCases": ["classification", "regression"],
+    "weightAvailability": "not-applicable",
+    "yearAnnotation": "Breiman published Bagging Predictors in the August 1996 issue of Machine Learning; the publisher establishes the month and year, not a release day."
+  },
+  {
+    "aliases": ["Uniform Manifold Approximation and Projection"],
+    "categories": ["classical-ml"],
+    "categoryDetails": {
+      "classical-ml": {
+        "algorithmTypes": ["dimensionality-reduction", "visualisation"],
+        "featureTypes": ["high-dimensional"],
+        "frameworks": ["umap-learn"],
+        "learningParadigms": ["unsupervised"],
+        "objectives": ["embedding"]
+      }
+    },
+    "country": "Canada",
+    "entityType": "algorithm",
+    "family": ["Visualisation", "UMAP"],
+    "id": "umap",
+    "inputModalities": ["tabular-data"],
+    "minPool": 1,
+    "modelClass": "classical_ml",
+    "name": "UMAP",
+    "outputModalities": ["embeddings"],
+    "provider": "Leland McInnes, John Healy, James Melville",
+    "releaseDate": "2018-02-09",
+    "useCases": ["embedding"],
+    "weightAvailability": "not-applicable",
+    "yearAnnotation": "McInnes, Healy and Melville submitted the UMAP paper to arXiv on February 9, 2018 with Tutte Institute for Mathematics and Computing affiliations; the reference umap-learn implementation is BSD-3-Clause."
+  },
+  {
+    "aliases": ["Isometric Mapping"],
+    "categories": ["classical-ml"],
+    "categoryDetails": {
+      "classical-ml": {
+        "algorithmTypes": ["dimensionality-reduction"],
+        "featureTypes": ["high-dimensional"],
+        "frameworks": ["scikit-learn"],
+        "learningParadigms": ["unsupervised"],
+        "objectives": ["embedding"]
+      }
+    },
+    "country": "United States",
+    "entityType": "algorithm",
+    "family": ["Manifold learning", "Isomap"],
+    "id": "isomap",
+    "inputModalities": ["tabular-data"],
+    "minPool": 2,
+    "modelClass": "classical_ml",
+    "name": "Isomap",
+    "outputModalities": ["embeddings"],
+    "provider": "Joshua B. Tenenbaum, Vin de Silva, John C. Langford",
+    "releaseDate": "2000-12-22",
+    "useCases": ["embedding"],
+    "weightAvailability": "not-applicable",
+    "yearAnnotation": "Tenenbaum, de Silva and Langford published the Isomap paper in Science on December 22, 2000, with Stanford and Carnegie Mellon affiliations."
+  },
+  {
+    "aliases": ["LLE"],
+    "categories": ["classical-ml"],
+    "categoryDetails": {
+      "classical-ml": {
+        "algorithmTypes": ["dimensionality-reduction"],
+        "featureTypes": ["high-dimensional"],
+        "frameworks": ["scikit-learn"],
+        "learningParadigms": ["unsupervised"],
+        "objectives": ["embedding"]
+      }
+    },
+    "country": "United Kingdom / United States",
+    "entityType": "algorithm",
+    "family": ["Manifold learning", "Locally", "Linear", "Embedding"],
+    "id": "locally-linear-embedding",
+    "inputModalities": ["tabular-data"],
+    "minPool": 2,
+    "modelClass": "classical_ml",
+    "name": "Locally Linear Embedding",
+    "outputModalities": ["embeddings"],
+    "provider": "Sam T. Roweis, Lawrence K. Saul",
+    "releaseDate": "2000-12-22",
+    "useCases": ["embedding"],
+    "weightAvailability": "not-applicable",
+    "yearAnnotation": "Roweis and Saul published Locally Linear Embedding in Science on December 22, 2000, with University College London (Gatsby Unit) and AT&T Labs affiliations."
   }
 ]

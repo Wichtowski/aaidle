@@ -978,5 +978,148 @@
         "frameworks": ["opencv"]
       }
     }
+  },
+  {
+    "id": "non-local-means",
+    "name": "Non-Local Means",
+    "modelClass": "image_processing",
+    "entityType": "algorithm",
+    "minPool": 1,
+    "provider": "Antoni Buades, Bartomeu Coll and Jean-Michel Morel",
+    "family": ["Edge-preserving smoothing", "Non", "Local", "Means"],
+    "aliases": ["NLM", "Non-local means denoising"],
+    "categories": ["filters"],
+    "inputModalities": ["image"],
+    "outputModalities": ["filtered-image"],
+    "useCases": ["denoising", "smoothing"],
+    "weightAvailability": "not-applicable",
+    "country": "Spain / France",
+    "releaseDate": "2005",
+    "categoryDetails": {
+      "filters": {
+        "operationTypes": ["denoising", "smoothing"],
+        "kernelBased": true,
+        "kernelSizes": [],
+        "linearity": "non-linear",
+        "requiresTraining": false,
+        "outputTypes": ["filtered-image"],
+        "frameworks": ["opencv", "scikit-image"]
+      }
+    }
+  },
+  {
+    "id": "anisotropic-diffusion",
+    "name": "Anisotropic Diffusion",
+    "modelClass": "image_processing",
+    "entityType": "algorithm",
+    "minPool": 2,
+    "provider": "Pietro Perona and Jitendra Malik",
+    "family": ["Edge-preserving smoothing", "Anisotropic", "Diffusion"],
+    "aliases": ["Perona-Malik diffusion", "Perona-Malik"],
+    "categories": ["filters"],
+    "inputModalities": ["image"],
+    "outputModalities": ["filtered-image"],
+    "useCases": ["denoising", "smoothing"],
+    "weightAvailability": "not-applicable",
+    "country": "United States",
+    "releaseDate": "1990",
+    "categoryDetails": {
+      "filters": {
+        "operationTypes": ["denoising", "smoothing", "edge-detection"],
+        "kernelBased": true,
+        "kernelSizes": ["3x3"],
+        "linearity": "non-linear",
+        "requiresTraining": false,
+        "outputTypes": ["filtered-image"],
+        "frameworks": ["opencv"]
+      }
+    }
+  },
+  {
+    "id": "guided-filter",
+    "name": "Guided Filter",
+    "modelClass": "image_processing",
+    "entityType": "algorithm",
+    "minPool": 2,
+    "provider": "Kaiming He, Jian Sun and Xiaoou Tang",
+    "family": ["Edge-preserving smoothing", "Guided", "Filter"],
+    "aliases": ["Guided image filtering"],
+    "categories": ["filters"],
+    "inputModalities": ["image"],
+    "outputModalities": ["filtered-image"],
+    "useCases": ["smoothing", "denoising"],
+    "weightAvailability": "not-applicable",
+    "country": "China",
+    "releaseDate": "2010",
+    "categoryDetails": {
+      "filters": {
+        "operationTypes": ["smoothing", "denoising"],
+        "kernelBased": true,
+        "kernelSizes": [],
+        "linearity": "non-linear",
+        "requiresTraining": false,
+        "outputTypes": ["filtered-image"],
+        "frameworks": ["opencv"]
+      }
+    }
+  },
+  {
+    "id": "clahe",
+    "name": "CLAHE",
+    "modelClass": "image_processing",
+    "entityType": "algorithm",
+    "minPool": 1,
+    "provider": "Stephen M. Pizer and colleagues",
+    "family": ["Contrast enhancement", "CLAHE"],
+    "aliases": [
+      "Contrast Limited Adaptive Histogram Equalization",
+      "Adaptive histogram equalization"
+    ],
+    "categories": ["filters"],
+    "inputModalities": ["image"],
+    "outputModalities": ["enhanced-image"],
+    "useCases": ["contrast-enhancement"],
+    "weightAvailability": "not-applicable",
+    "country": "United States",
+    "releaseDate": "1987",
+    "categoryDetails": {
+      "filters": {
+        "operationTypes": ["contrast-enhancement"],
+        "kernelBased": false,
+        "kernelSizes": [],
+        "linearity": "non-linear",
+        "requiresTraining": false,
+        "outputTypes": ["enhanced-image"],
+        "frameworks": ["opencv", "scikit-image"]
+      }
+    }
+  },
+  {
+    "id": "mser",
+    "name": "MSER",
+    "modelClass": "image_processing",
+    "entityType": "algorithm",
+    "minPool": 2,
+    "provider": "Jiri Matas, Ondrej Chum, Martin Urban and Tomas Pajdla",
+    "family": ["Feature detection", "MSER"],
+    "aliases": ["Maximally Stable Extremal Regions"],
+    "categories": ["filters"],
+    "inputModalities": ["image"],
+    "outputModalities": ["segmentation-mask", "keypoints"],
+    "useCases": ["feature-detection", "segmentation"],
+    "weightAvailability": "not-applicable",
+    "country": "Czech Republic",
+    "releaseDate": "2002",
+    "categoryDetails": {
+      "filters": {
+        "operationTypes": ["feature-detection", "segmentation"],
+        "kernelBased": false,
+        "kernelSizes": [],
+        "linearity": "non-linear",
+        "requiresTraining": false,
+        "outputTypes": ["segmentation-mask", "keypoints"],
+        "frameworks": ["opencv"]
+      }
+    }
   }
 ]
