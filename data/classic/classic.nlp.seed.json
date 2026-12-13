@@ -1133,5 +1133,101 @@
         "trainingDatasets": ["mimic-iii"]
       }
     }
+  },
+  {
+    "id": "qwen3-embedding-0-6b",
+    "name": "Qwen3-Embedding 0.6B",
+    "modelClass": "embedding",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba Cloud (Qwen)",
+    "family": ["Qwen3", "Embedding", "0.6B"],
+    "aliases": ["Qwen3-Embedding", "Qwen/Qwen3-Embedding-0.6B"],
+    "categories": ["nlp", "embedding", "multilingual"],
+    "inputModalities": ["text"],
+    "outputModalities": ["embeddings"],
+    "useCases": [
+      "embeddings",
+      "retrieval",
+      "semantic-search",
+      "classification",
+      "clustering"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2025-06-05",
+    "contextWindowTokens": 32768,
+    "categoryDetails": {
+      "nlp": {
+        "nlpTasks": ["embeddings", "retrieval", "classification"],
+        "supportedLanguages": ["english", "chinese"],
+        "architecture": ["decoder-only"],
+        "trainingDatasets": ["undisclosed"]
+      }
+    }
+  },
+  {
+    "id": "neobert",
+    "name": "NeoBERT",
+    "modelClass": "encoder",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Chandar Research Lab / Mila",
+    "family": ["NeoBERT"],
+    "aliases": ["Neo BERT", "chandar-lab/NeoBERT"],
+    "categories": ["nlp", "embedding"],
+    "inputModalities": ["text"],
+    "outputModalities": ["embeddings"],
+    "useCases": ["embeddings", "text-classification", "retrieval"],
+    "weightAvailability": "open",
+    "country": "Canada",
+    "releaseDate": "2025-02-28",
+    "contextWindowTokens": 4096,
+    "categoryDetails": {
+      "nlp": {
+        "nlpTasks": ["embeddings", "text-classification", "retrieval"],
+        "supportedLanguages": ["english"],
+        "architecture": ["encoder"],
+        "trainingDatasets": ["refinedweb"]
+      }
+    }
+  },
+  {
+    "id": "mmbert-base",
+    "name": "mmBERT Base",
+    "modelClass": "encoder",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Johns Hopkins University",
+    "family": ["mmBERT", "Base"],
+    "aliases": ["mmBERT", "jhu-clsp/mmBERT-base"],
+    "categories": ["nlp", "multilingual"],
+    "inputModalities": ["text"],
+    "outputModalities": ["embeddings"],
+    "useCases": [
+      "text-classification",
+      "embeddings",
+      "multilingual-nlp",
+      "retrieval"
+    ],
+    "weightAvailability": "open",
+    "country": "United States",
+    "releaseDate": "2025",
+    "contextWindowTokens": 8192,
+    "categoryDetails": {
+      "nlp": {
+        "nlpTasks": ["text-classification", "embeddings", "multilingual-nlp"],
+        "supportedLanguages": [
+          "english",
+          "chinese",
+          "spanish",
+          "french",
+          "german",
+          "japanese"
+        ],
+        "architecture": ["encoder", "modernbert"],
+        "trainingDatasets": ["undisclosed"]
+      }
+    }
   }
 ]

@@ -745,7 +745,7 @@
     ],
     "weightAvailability": "closed",
     "country": "United States",
-    "releaseDate": "2025",
+    "releaseDate": "2025-02-17",
     "reasoningSupport": "no",
     "contextWindowTokens": 131072,
     "categoryDetails": {
@@ -16349,6 +16349,7425 @@
         "supportedLanguages": [],
         "toolUse": true,
         "multimodal": true
+      }
+    }
+  },
+  {
+    "aliases": [
+      "Extremely Randomized Trees",
+      "ExtraTrees"
+    ],
+    "categories": [
+      "classical-ml"
+    ],
+    "categoryDetails": {
+      "classical-ml": {
+        "algorithmTypes": [
+          "random-forest",
+          "decision-tree"
+        ],
+        "featureTypes": [
+          "tabular"
+        ],
+        "frameworks": [
+          "scikit-learn"
+        ],
+        "learningParadigms": [
+          "supervised"
+        ],
+        "objectives": [
+          "classification",
+          "regression"
+        ]
+      }
+    },
+    "country": "Belgium",
+    "entityType": "algorithm",
+    "family": [
+      "Tree Ensembles",
+      "Extra",
+      "Trees"
+    ],
+    "id": "extra-trees",
+    "inputModalities": [
+      "tabular-data"
+    ],
+    "minPool": 2,
+    "modelClass": "classical_ml",
+    "name": "Extra Trees",
+    "outputModalities": [
+      "predictions"
+    ],
+    "provider": "Pierre Geurts, Damien Ernst, Louis Wehenkel",
+    "releaseDate": "2006",
+    "useCases": [
+      "classification",
+      "regression",
+      "feature-importance"
+    ],
+    "weightAvailability": "not-applicable",
+    "yearAnnotation": "Geurts, Ernst and Wehenkel published Extremely Randomized Trees online on March 2, 2006 (Machine Learning 63, April 2006) at the University of Liege, Belgium; a 2003 technical report preceded it."
+  },
+  {
+    "aliases": [
+      "Bootstrap Aggregating",
+      "Bagging Predictors"
+    ],
+    "categories": [
+      "classical-ml"
+    ],
+    "categoryDetails": {
+      "classical-ml": {
+        "algorithmTypes": [
+          "classification",
+          "regression"
+        ],
+        "featureTypes": [
+          "tabular"
+        ],
+        "frameworks": [
+          "scikit-learn"
+        ],
+        "learningParadigms": [
+          "supervised"
+        ],
+        "objectives": [
+          "classification",
+          "regression"
+        ]
+      }
+    },
+    "country": "United States",
+    "entityType": "algorithm",
+    "family": [
+      "Tree Ensembles",
+      "Bagging"
+    ],
+    "id": "bagging",
+    "inputModalities": [
+      "tabular-data"
+    ],
+    "minPool": 1,
+    "modelClass": "classical_ml",
+    "name": "Bagging",
+    "outputModalities": [
+      "predictions"
+    ],
+    "provider": "Leo Breiman",
+    "releaseDate": "1996",
+    "useCases": [
+      "classification",
+      "regression"
+    ],
+    "weightAvailability": "not-applicable",
+    "yearAnnotation": "Breiman published Bagging Predictors in the August 1996 issue of Machine Learning; the publisher establishes the month and year, not a release day."
+  },
+  {
+    "aliases": [
+      "Uniform Manifold Approximation and Projection"
+    ],
+    "categories": [
+      "classical-ml"
+    ],
+    "categoryDetails": {
+      "classical-ml": {
+        "algorithmTypes": [
+          "dimensionality-reduction",
+          "visualisation"
+        ],
+        "featureTypes": [
+          "high-dimensional"
+        ],
+        "frameworks": [
+          "umap-learn"
+        ],
+        "learningParadigms": [
+          "unsupervised"
+        ],
+        "objectives": [
+          "embedding"
+        ]
+      }
+    },
+    "country": "Canada",
+    "entityType": "algorithm",
+    "family": [
+      "Visualisation",
+      "UMAP"
+    ],
+    "id": "umap",
+    "inputModalities": [
+      "tabular-data"
+    ],
+    "minPool": 1,
+    "modelClass": "classical_ml",
+    "name": "UMAP",
+    "outputModalities": [
+      "embeddings"
+    ],
+    "provider": "Leland McInnes, John Healy, James Melville",
+    "releaseDate": "2018-02-09",
+    "useCases": [
+      "embedding"
+    ],
+    "weightAvailability": "not-applicable",
+    "yearAnnotation": "McInnes, Healy and Melville submitted the UMAP paper to arXiv on February 9, 2018 with Tutte Institute for Mathematics and Computing affiliations; the reference umap-learn implementation is BSD-3-Clause."
+  },
+  {
+    "aliases": [
+      "Isometric Mapping"
+    ],
+    "categories": [
+      "classical-ml"
+    ],
+    "categoryDetails": {
+      "classical-ml": {
+        "algorithmTypes": [
+          "dimensionality-reduction"
+        ],
+        "featureTypes": [
+          "high-dimensional"
+        ],
+        "frameworks": [
+          "scikit-learn"
+        ],
+        "learningParadigms": [
+          "unsupervised"
+        ],
+        "objectives": [
+          "embedding"
+        ]
+      }
+    },
+    "country": "United States",
+    "entityType": "algorithm",
+    "family": [
+      "Manifold learning",
+      "Isomap"
+    ],
+    "id": "isomap",
+    "inputModalities": [
+      "tabular-data"
+    ],
+    "minPool": 2,
+    "modelClass": "classical_ml",
+    "name": "Isomap",
+    "outputModalities": [
+      "embeddings"
+    ],
+    "provider": "Joshua B. Tenenbaum, Vin de Silva, John C. Langford",
+    "releaseDate": "2000-12-22",
+    "useCases": [
+      "embedding"
+    ],
+    "weightAvailability": "not-applicable",
+    "yearAnnotation": "Tenenbaum, de Silva and Langford published the Isomap paper in Science on December 22, 2000, with Stanford and Carnegie Mellon affiliations."
+  },
+  {
+    "aliases": [
+      "LLE"
+    ],
+    "categories": [
+      "classical-ml"
+    ],
+    "categoryDetails": {
+      "classical-ml": {
+        "algorithmTypes": [
+          "dimensionality-reduction"
+        ],
+        "featureTypes": [
+          "high-dimensional"
+        ],
+        "frameworks": [
+          "scikit-learn"
+        ],
+        "learningParadigms": [
+          "unsupervised"
+        ],
+        "objectives": [
+          "embedding"
+        ]
+      }
+    },
+    "country": "United Kingdom / United States",
+    "entityType": "algorithm",
+    "family": [
+      "Manifold learning",
+      "Locally",
+      "Linear",
+      "Embedding"
+    ],
+    "id": "locally-linear-embedding",
+    "inputModalities": [
+      "tabular-data"
+    ],
+    "minPool": 2,
+    "modelClass": "classical_ml",
+    "name": "Locally Linear Embedding",
+    "outputModalities": [
+      "embeddings"
+    ],
+    "provider": "Sam T. Roweis, Lawrence K. Saul",
+    "releaseDate": "2000-12-22",
+    "useCases": [
+      "embedding"
+    ],
+    "weightAvailability": "not-applicable",
+    "yearAnnotation": "Roweis and Saul published Locally Linear Embedding in Science on December 22, 2000, with University College London (Gatsby Unit) and AT&T Labs affiliations."
+  },
+  {
+    "id": "sam-3",
+    "name": "Segment Anything 3",
+    "modelClass": "vision",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Meta",
+    "family": [
+      "SAM",
+      "Segment",
+      "Anything",
+      "3"
+    ],
+    "aliases": [
+      "SAM 3",
+      "SAM3"
+    ],
+    "categories": [
+      "computer-vision",
+      "segmentation",
+      "video"
+    ],
+    "inputModalities": [
+      "image",
+      "video",
+      "text",
+      "points",
+      "boxes"
+    ],
+    "outputModalities": [
+      "segmentation-mask",
+      "bounding-boxes"
+    ],
+    "useCases": [
+      "vision",
+      "segmentation",
+      "object-tracking"
+    ],
+    "weightAvailability": "restricted",
+    "country": "United States",
+    "releaseDate": "2025-11-19",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": [
+          "image-segmentation",
+          "video-segmentation",
+          "instance-segmentation",
+          "zero-shot-segmentation"
+        ],
+        "architecture": [
+          "detr",
+          "vision-transformer"
+        ],
+        "trainingDatasets": [
+          "sa-co"
+        ],
+        "license": "sam-license"
+      }
+    }
+  },
+  {
+    "id": "dinov3",
+    "name": "DINOv3",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 1,
+    "provider": "Meta",
+    "family": [
+      "DINO",
+      "v3"
+    ],
+    "aliases": [
+      "DINO v3",
+      "DINOv3 ViT-7B"
+    ],
+    "categories": [
+      "computer-vision",
+      "image-classification",
+      "embedding"
+    ],
+    "inputModalities": [
+      "image"
+    ],
+    "outputModalities": [
+      "embeddings"
+    ],
+    "useCases": [
+      "vision",
+      "embeddings",
+      "classification",
+      "segmentation"
+    ],
+    "weightAvailability": "restricted",
+    "country": "United States",
+    "releaseDate": "2025-08-14",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": [
+          "image-embedding",
+          "image-classification",
+          "semantic-segmentation"
+        ],
+        "architecture": [
+          "vision-transformer",
+          "convnext"
+        ],
+        "trainingDatasets": [
+          "lvd-1689m"
+        ],
+        "license": "dinov3-license"
+      }
+    }
+  },
+  {
+    "id": "siglip-2-base-patch16-224",
+    "name": "SigLIP 2 Base Patch16-224",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Google",
+    "family": [
+      "SigLIP",
+      "2",
+      "Base",
+      "Patch16",
+      "224"
+    ],
+    "aliases": [
+      "SigLIP 2",
+      "SigLIP2",
+      "google/siglip2-base-patch16-224"
+    ],
+    "categories": [
+      "computer-vision",
+      "multimodal",
+      "embedding",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "image",
+      "text"
+    ],
+    "outputModalities": [
+      "embeddings"
+    ],
+    "useCases": [
+      "vision",
+      "embeddings",
+      "classification"
+    ],
+    "weightAvailability": "open",
+    "country": "United States",
+    "releaseDate": "2025-02-20",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": [
+          "image-embedding",
+          "image-classification"
+        ],
+        "architecture": [
+          "dual-encoder",
+          "vision-transformer"
+        ],
+        "trainingDatasets": [
+          "webli"
+        ],
+        "license": "apache-2.0"
+      }
+    }
+  },
+  {
+    "id": "depth-anything-v2",
+    "name": "Depth Anything V2",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 2,
+    "provider": "HKU / TikTok",
+    "family": [
+      "Depth",
+      "Anything",
+      "V2"
+    ],
+    "aliases": [
+      "Depth Anything 2",
+      "DepthAnythingV2"
+    ],
+    "categories": [
+      "computer-vision",
+      "depth-estimation"
+    ],
+    "inputModalities": [
+      "image"
+    ],
+    "outputModalities": [
+      "depth-map"
+    ],
+    "useCases": [
+      "vision",
+      "depth-estimation"
+    ],
+    "weightAvailability": "open",
+    "country": "Hong Kong / China",
+    "releaseDate": "2024-06-14",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": [
+          "depth-estimation"
+        ],
+        "architecture": [
+          "dinov2",
+          "dpt"
+        ],
+        "trainingDatasets": [
+          "synthetic-labeled-images",
+          "unlabeled-real-images"
+        ],
+        "license": null
+      }
+    }
+  },
+  {
+    "id": "yolov12",
+    "name": "YOLOv12",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 1,
+    "provider": "University at Buffalo, SUNY / UCAS",
+    "family": [
+      "YOLO",
+      "v12"
+    ],
+    "aliases": [
+      "YOLO v12",
+      "YOLO12"
+    ],
+    "categories": [
+      "computer-vision",
+      "object-detection"
+    ],
+    "inputModalities": [
+      "image"
+    ],
+    "outputModalities": [
+      "bounding-boxes",
+      "labels"
+    ],
+    "useCases": [
+      "object-detection",
+      "vision",
+      "real-time-inference"
+    ],
+    "weightAvailability": "open",
+    "country": "United States / China",
+    "releaseDate": "2025-02-18",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": [
+          "object-detection"
+        ],
+        "architecture": [
+          "yolo",
+          "attention"
+        ],
+        "trainingDatasets": [
+          "coco"
+        ],
+        "license": "agpl-3.0"
+      },
+      "object-detection": {
+        "detectionTypes": [
+          "object-detection"
+        ],
+        "architecture": [
+          "yolo",
+          "attention"
+        ],
+        "trainingDatasets": [
+          "coco"
+        ],
+        "realTimeCapable": true
+      }
+    }
+  },
+  {
+    "id": "yolov9",
+    "name": "YOLOv9",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 1,
+    "provider": "Academia Sinica",
+    "family": [
+      "YOLO",
+      "v9"
+    ],
+    "aliases": [
+      "YOLO v9",
+      "YOLOv9 GELAN"
+    ],
+    "categories": [
+      "computer-vision",
+      "object-detection"
+    ],
+    "inputModalities": [
+      "image"
+    ],
+    "outputModalities": [
+      "bounding-boxes",
+      "labels"
+    ],
+    "useCases": [
+      "object-detection",
+      "vision",
+      "real-time-inference"
+    ],
+    "weightAvailability": "open",
+    "country": "Taiwan",
+    "releaseDate": "2024-02-21",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": [
+          "object-detection"
+        ],
+        "architecture": [
+          "yolo",
+          "gelan"
+        ],
+        "trainingDatasets": [
+          "coco"
+        ],
+        "license": "gpl-3.0"
+      },
+      "object-detection": {
+        "detectionTypes": [
+          "object-detection"
+        ],
+        "architecture": [
+          "yolo",
+          "gelan"
+        ],
+        "trainingDatasets": [
+          "coco"
+        ],
+        "realTimeCapable": true
+      }
+    }
+  },
+  {
+    "id": "d-fine",
+    "name": "D-FINE",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 2,
+    "provider": "University of Science and Technology of China",
+    "family": [
+      "D-FINE",
+      "DETR"
+    ],
+    "aliases": [
+      "DFINE",
+      "D FINE"
+    ],
+    "categories": [
+      "computer-vision",
+      "object-detection"
+    ],
+    "inputModalities": [
+      "image"
+    ],
+    "outputModalities": [
+      "bounding-boxes",
+      "labels"
+    ],
+    "useCases": [
+      "object-detection",
+      "vision",
+      "real-time-inference"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2024-10-18",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": [
+          "object-detection"
+        ],
+        "architecture": [
+          "d-fine",
+          "rt-detr",
+          "detr"
+        ],
+        "trainingDatasets": [
+          "coco-2017",
+          "objects365"
+        ],
+        "license": "apache-2.0"
+      },
+      "object-detection": {
+        "detectionTypes": [
+          "object-detection"
+        ],
+        "architecture": [
+          "d-fine",
+          "rt-detr",
+          "detr"
+        ],
+        "trainingDatasets": [
+          "coco-2017",
+          "objects365"
+        ],
+        "realTimeCapable": true
+      }
+    }
+  },
+  {
+    "id": "yolox",
+    "name": "YOLOX",
+    "modelClass": "vision",
+    "entityType": "model_family",
+    "minPool": 2,
+    "provider": "Megvii",
+    "family": [
+      "YOLO",
+      "X"
+    ],
+    "aliases": [
+      "YOLO X"
+    ],
+    "categories": [
+      "computer-vision",
+      "object-detection"
+    ],
+    "inputModalities": [
+      "image"
+    ],
+    "outputModalities": [
+      "bounding-boxes",
+      "labels"
+    ],
+    "useCases": [
+      "object-detection",
+      "vision",
+      "real-time-inference"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2021-07-18",
+    "categoryDetails": {
+      "computer-vision": {
+        "visionTasks": [
+          "object-detection"
+        ],
+        "architecture": [
+          "yolo"
+        ],
+        "trainingDatasets": [
+          "coco"
+        ],
+        "license": "apache-2.0"
+      },
+      "object-detection": {
+        "detectionTypes": [
+          "object-detection"
+        ],
+        "architecture": [
+          "yolo"
+        ],
+        "trainingDatasets": [
+          "coco"
+        ],
+        "realTimeCapable": true
+      }
+    }
+  },
+  {
+    "id": "non-local-means",
+    "name": "Non-Local Means",
+    "modelClass": "image_processing",
+    "entityType": "algorithm",
+    "minPool": 1,
+    "provider": "Antoni Buades, Bartomeu Coll and Jean-Michel Morel",
+    "family": [
+      "Edge-preserving smoothing",
+      "Non",
+      "Local",
+      "Means"
+    ],
+    "aliases": [
+      "NLM",
+      "Non-local means denoising"
+    ],
+    "categories": [
+      "filters"
+    ],
+    "inputModalities": [
+      "image"
+    ],
+    "outputModalities": [
+      "filtered-image"
+    ],
+    "useCases": [
+      "denoising",
+      "smoothing"
+    ],
+    "weightAvailability": "not-applicable",
+    "country": "Spain / France",
+    "releaseDate": "2005",
+    "categoryDetails": {
+      "filters": {
+        "operationTypes": [
+          "denoising",
+          "smoothing"
+        ],
+        "kernelBased": true,
+        "kernelSizes": [],
+        "linearity": "non-linear",
+        "requiresTraining": false,
+        "outputTypes": [
+          "filtered-image"
+        ],
+        "frameworks": [
+          "opencv",
+          "scikit-image"
+        ]
+      }
+    }
+  },
+  {
+    "id": "anisotropic-diffusion",
+    "name": "Anisotropic Diffusion",
+    "modelClass": "image_processing",
+    "entityType": "algorithm",
+    "minPool": 2,
+    "provider": "Pietro Perona and Jitendra Malik",
+    "family": [
+      "Edge-preserving smoothing",
+      "Anisotropic",
+      "Diffusion"
+    ],
+    "aliases": [
+      "Perona-Malik diffusion",
+      "Perona-Malik"
+    ],
+    "categories": [
+      "filters"
+    ],
+    "inputModalities": [
+      "image"
+    ],
+    "outputModalities": [
+      "filtered-image"
+    ],
+    "useCases": [
+      "denoising",
+      "smoothing"
+    ],
+    "weightAvailability": "not-applicable",
+    "country": "United States",
+    "releaseDate": "1990",
+    "categoryDetails": {
+      "filters": {
+        "operationTypes": [
+          "denoising",
+          "smoothing",
+          "edge-detection"
+        ],
+        "kernelBased": true,
+        "kernelSizes": [
+          "3x3"
+        ],
+        "linearity": "non-linear",
+        "requiresTraining": false,
+        "outputTypes": [
+          "filtered-image"
+        ],
+        "frameworks": [
+          "opencv"
+        ]
+      }
+    }
+  },
+  {
+    "id": "guided-filter",
+    "name": "Guided Filter",
+    "modelClass": "image_processing",
+    "entityType": "algorithm",
+    "minPool": 2,
+    "provider": "Kaiming He, Jian Sun and Xiaoou Tang",
+    "family": [
+      "Edge-preserving smoothing",
+      "Guided",
+      "Filter"
+    ],
+    "aliases": [
+      "Guided image filtering"
+    ],
+    "categories": [
+      "filters"
+    ],
+    "inputModalities": [
+      "image"
+    ],
+    "outputModalities": [
+      "filtered-image"
+    ],
+    "useCases": [
+      "smoothing",
+      "denoising"
+    ],
+    "weightAvailability": "not-applicable",
+    "country": "China",
+    "releaseDate": "2010",
+    "categoryDetails": {
+      "filters": {
+        "operationTypes": [
+          "smoothing",
+          "denoising"
+        ],
+        "kernelBased": true,
+        "kernelSizes": [],
+        "linearity": "non-linear",
+        "requiresTraining": false,
+        "outputTypes": [
+          "filtered-image"
+        ],
+        "frameworks": [
+          "opencv"
+        ]
+      }
+    }
+  },
+  {
+    "id": "clahe",
+    "name": "CLAHE",
+    "modelClass": "image_processing",
+    "entityType": "algorithm",
+    "minPool": 1,
+    "provider": "Stephen M. Pizer and colleagues",
+    "family": [
+      "Contrast enhancement",
+      "CLAHE"
+    ],
+    "aliases": [
+      "Contrast Limited Adaptive Histogram Equalization",
+      "Adaptive histogram equalization"
+    ],
+    "categories": [
+      "filters"
+    ],
+    "inputModalities": [
+      "image"
+    ],
+    "outputModalities": [
+      "enhanced-image"
+    ],
+    "useCases": [
+      "contrast-enhancement"
+    ],
+    "weightAvailability": "not-applicable",
+    "country": "United States",
+    "releaseDate": "1987",
+    "categoryDetails": {
+      "filters": {
+        "operationTypes": [
+          "contrast-enhancement"
+        ],
+        "kernelBased": false,
+        "kernelSizes": [],
+        "linearity": "non-linear",
+        "requiresTraining": false,
+        "outputTypes": [
+          "enhanced-image"
+        ],
+        "frameworks": [
+          "opencv",
+          "scikit-image"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mser",
+    "name": "MSER",
+    "modelClass": "image_processing",
+    "entityType": "algorithm",
+    "minPool": 2,
+    "provider": "Jiri Matas, Ondrej Chum, Martin Urban and Tomas Pajdla",
+    "family": [
+      "Feature detection",
+      "MSER"
+    ],
+    "aliases": [
+      "Maximally Stable Extremal Regions"
+    ],
+    "categories": [
+      "filters"
+    ],
+    "inputModalities": [
+      "image"
+    ],
+    "outputModalities": [
+      "segmentation-mask",
+      "keypoints"
+    ],
+    "useCases": [
+      "feature-detection",
+      "segmentation"
+    ],
+    "weightAvailability": "not-applicable",
+    "country": "Czech Republic",
+    "releaseDate": "2002",
+    "categoryDetails": {
+      "filters": {
+        "operationTypes": [
+          "feature-detection",
+          "segmentation"
+        ],
+        "kernelBased": false,
+        "kernelSizes": [],
+        "linearity": "non-linear",
+        "requiresTraining": false,
+        "outputTypes": [
+          "segmentation-mask",
+          "keypoints"
+        ],
+        "frameworks": [
+          "opencv"
+        ]
+      }
+    }
+  },
+  {
+    "id": "claude-1",
+    "name": "Claude 1",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Anthropic",
+    "family": [
+      "Claude",
+      "1"
+    ],
+    "aliases": [
+      "Claude v1"
+    ],
+    "categories": [
+      "language-model"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "summarization"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2023-03-14",
+    "reasoningSupport": "no",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": false
+      }
+    }
+  },
+  {
+    "id": "claude-instant",
+    "name": "Claude Instant",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Anthropic",
+    "family": [
+      "Claude",
+      "Instant"
+    ],
+    "aliases": [
+      "Claude Instant 1"
+    ],
+    "categories": [
+      "language-model"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "summarization"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2023-03-14",
+    "reasoningSupport": "no",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": false
+      }
+    }
+  },
+  {
+    "id": "claude-2",
+    "name": "Claude 2",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Anthropic",
+    "family": [
+      "Claude",
+      "2"
+    ],
+    "aliases": [
+      "Claude v2"
+    ],
+    "categories": [
+      "language-model"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "summarization"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2023-07-11",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 100000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": false
+      }
+    }
+  },
+  {
+    "id": "claude-2-1",
+    "name": "Claude 2.1",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Anthropic",
+    "family": [
+      "Claude",
+      "2",
+      "2.1"
+    ],
+    "aliases": [
+      "Claude v2.1"
+    ],
+    "categories": [
+      "language-model"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "summarization"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2023-11-21",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 200000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false
+      }
+    }
+  },
+  {
+    "id": "claude-mythos-5",
+    "name": "Claude Mythos 5",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Anthropic",
+    "family": [
+      "Claude",
+      "Mythos",
+      "5"
+    ],
+    "aliases": [
+      "Claude Mythos 5"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "cybersecurity"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-06-09",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1000000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "claude-mythos-5-1",
+    "name": "Claude Mythos 5.1",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Anthropic",
+    "family": [
+      "Claude",
+      "Mythos",
+      "5.1"
+    ],
+    "aliases": [
+      "Claude Mythos 5.1"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "cybersecurity"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-09-01",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1000000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "claude-haiku-5-5",
+    "name": "Claude Haiku 5.5",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Anthropic",
+    "family": [
+      "Claude",
+      "Haiku",
+      "5.5"
+    ],
+    "aliases": [
+      "Claude Haiku 5.5"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-10-07",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 1000000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "claude-fable-5-2",
+    "name": "Claude Fable 5.2",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Anthropic",
+    "family": [
+      "Claude",
+      "Fable",
+      "5.2"
+    ],
+    "aliases": [
+      "Claude Fable 5.2"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-11-09",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1000000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "claude-mythos-5-2",
+    "name": "Claude Mythos 5.2",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Anthropic",
+    "family": [
+      "Claude",
+      "Mythos",
+      "5.2"
+    ],
+    "aliases": [
+      "Claude Mythos 5.2"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "cybersecurity"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-11-09",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1000000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "gpt-3",
+    "name": "GPT-3",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "family": [
+      "GPT",
+      "3"
+    ],
+    "aliases": [
+      "GPT3",
+      "GPT 3",
+      "davinci"
+    ],
+    "categories": [
+      "language-model"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "creative-writing"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2020-05-28",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 2048,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": false,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "o1-mini",
+    "name": "o1-mini",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "OpenAI",
+    "family": [
+      "o-series",
+      "o1",
+      "mini"
+    ],
+    "aliases": [
+      "OpenAI o1-mini",
+      "o1 mini"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "mathematics",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2024-09-12",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 128000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": false,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "o3-mini",
+    "name": "o3-mini",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "family": [
+      "o-series",
+      "o3",
+      "mini"
+    ],
+    "aliases": [
+      "OpenAI o3-mini",
+      "o3 mini"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "mathematics",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-01-31",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 200000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gpt-4-5",
+    "name": "GPT-4.5",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "family": [
+      "GPT",
+      "4.5"
+    ],
+    "aliases": [
+      "GPT 4.5",
+      "GPT-4.5 Preview",
+      "Orion"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "creative-writing"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-02-27",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 128000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gpt-4-1-mini",
+    "name": "GPT-4.1 mini",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "family": [
+      "GPT",
+      "4.1",
+      "mini"
+    ],
+    "aliases": [
+      "GPT 4.1 mini",
+      "GPT 4 1 mini"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-04-14",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 1047576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gpt-4-1-nano",
+    "name": "GPT-4.1 nano",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "OpenAI",
+    "family": [
+      "GPT",
+      "4.1",
+      "nano"
+    ],
+    "aliases": [
+      "GPT 4.1 nano",
+      "GPT 4 1 nano"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-04-14",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 1047576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "o3-pro",
+    "name": "o3-pro",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "family": [
+      "o-series",
+      "o3",
+      "Pro"
+    ],
+    "aliases": [
+      "OpenAI o3-pro",
+      "o3 pro"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "mathematics",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-06-10",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 200000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gpt-5-codex",
+    "name": "GPT-5-Codex",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "OpenAI",
+    "family": [
+      "GPT",
+      "5",
+      "Codex"
+    ],
+    "aliases": [
+      "GPT 5 Codex"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "software-engineering"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-09-15",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 400000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gpt-5-1",
+    "name": "GPT-5.1",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "family": [
+      "GPT",
+      "5.1"
+    ],
+    "aliases": [
+      "GPT 5.1"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-11-12",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 400000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gpt-5-2",
+    "name": "GPT-5.2",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "family": [
+      "GPT",
+      "5.2"
+    ],
+    "aliases": [
+      "GPT 5.2"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-12-11",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 400000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gpt-6-1-terra",
+    "name": "GPT-6.1 Terra",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "family": [
+      "GPT",
+      "6.1",
+      "Terra"
+    ],
+    "aliases": [
+      "GPT 6.1 Terra"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-10-26",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 1050000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gpt-6-cyber",
+    "name": "GPT-6 Cyber",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "OpenAI",
+    "family": [
+      "GPT",
+      "6",
+      "Cyber"
+    ],
+    "aliases": [
+      "GPT 6 Cyber"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "cybersecurity",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-11-05",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1050000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gpt-6-2-astra",
+    "name": "GPT-6.2 Astra",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "family": [
+      "GPT",
+      "6.2",
+      "Astra"
+    ],
+    "aliases": [
+      "GPT 6.2 Astra"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-11-17",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1050000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gpt-6-2-sol",
+    "name": "GPT-6.2 Sol",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "OpenAI",
+    "family": [
+      "GPT",
+      "6.2",
+      "Sol"
+    ],
+    "aliases": [
+      "GPT 6.2 Sol"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-11-17",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1050000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gpt-6-3-astra",
+    "name": "GPT-6.3 Astra",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "OpenAI",
+    "family": [
+      "GPT",
+      "6.3",
+      "Astra"
+    ],
+    "aliases": [
+      "GPT 6.3 Astra"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-12-11",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1050000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gemini-2-5-flash-lite",
+    "name": "Gemini 2.5 Flash-Lite",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Google",
+    "family": [
+      "Gemini",
+      "2.5",
+      "Flash-Lite"
+    ],
+    "aliases": [
+      "Gemini Flash-Lite 2.5"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "files"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-06-17",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "gemma-3n-e4b-it",
+    "name": "Gemma 3n E4B IT",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Google",
+    "family": [
+      "Gemma",
+      "3n",
+      "E4B",
+      "IT"
+    ],
+    "aliases": [
+      "Gemma 3n E4B",
+      "Gemma 3n"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "vision"
+    ],
+    "weightAvailability": "restricted",
+    "country": "United States",
+    "releaseDate": "2025-06-26",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 32768,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gemini-3-pro",
+    "name": "Gemini 3 Pro",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Google",
+    "family": [
+      "Gemini",
+      "3",
+      "Pro"
+    ],
+    "aliases": [
+      "Gemini Pro 3"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "files"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-11-18",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "gemini-3-flash",
+    "name": "Gemini 3 Flash",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Google",
+    "family": [
+      "Gemini",
+      "3",
+      "Flash"
+    ],
+    "aliases": [
+      "Gemini Flash 3"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "files"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-12-17",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "gemini-3-1-pro",
+    "name": "Gemini 3.1 Pro",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Google",
+    "family": [
+      "Gemini",
+      "3.1",
+      "Pro"
+    ],
+    "aliases": [
+      "Gemini Pro 3.1"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "files"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-02-19",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "gemini-3-1-flash-lite",
+    "name": "Gemini 3.1 Flash-Lite",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Google",
+    "family": [
+      "Gemini",
+      "3.1",
+      "Flash-Lite"
+    ],
+    "aliases": [
+      "Gemini Flash-Lite 3.1"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "files"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-03-03",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "gemma-4-26b-a4b",
+    "name": "Gemma 4 26B A4B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Google",
+    "family": [
+      "Gemma",
+      "4",
+      "26B",
+      "A4B"
+    ],
+    "aliases": [
+      "Gemma 4 26B MoE",
+      "Gemma 4 26B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "open",
+    "country": "United States",
+    "releaseDate": "2026-04-02",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gemma-4-31b",
+    "name": "Gemma 4 31B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Google",
+    "family": [
+      "Gemma",
+      "4",
+      "31B"
+    ],
+    "aliases": [
+      "Gemma 4 31B Dense",
+      "Gemma 4 31B IT"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "open",
+    "country": "United States",
+    "releaseDate": "2026-04-02",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gemma-4-e2b",
+    "name": "Gemma 4 E2B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Google",
+    "family": [
+      "Gemma",
+      "4",
+      "E2B"
+    ],
+    "aliases": [
+      "Gemma 4 E2B IT"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "open",
+    "country": "United States",
+    "releaseDate": "2026-04-02",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 131072,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gemma-4-e4b",
+    "name": "Gemma 4 E4B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Google",
+    "family": [
+      "Gemma",
+      "4",
+      "E4B"
+    ],
+    "aliases": [
+      "Gemma 4 E4B IT"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "open",
+    "country": "United States",
+    "releaseDate": "2026-04-02",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 131072,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gemini-3-5-flash",
+    "name": "Gemini 3.5 Flash",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Google",
+    "family": [
+      "Gemini",
+      "3.5",
+      "Flash"
+    ],
+    "aliases": [
+      "Gemini Flash 3.5"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "files"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-05-19",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "gemma-4-12b-unified",
+    "name": "Gemma 4 12B Unified",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Google",
+    "family": [
+      "Gemma",
+      "4",
+      "12B",
+      "Unified"
+    ],
+    "aliases": [
+      "Gemma 4 12B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "open",
+    "country": "United States",
+    "releaseDate": "2026-06-03",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gemini-3-5-flash-lite",
+    "name": "Gemini 3.5 Flash-Lite",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Google",
+    "family": [
+      "Gemini",
+      "3.5",
+      "Flash-Lite"
+    ],
+    "aliases": [
+      "Gemini Flash-Lite 3.5"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "files"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-07-21",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "gemini-3-6-flash",
+    "name": "Gemini 3.6 Flash",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Google",
+    "family": [
+      "Gemini",
+      "3.6",
+      "Flash"
+    ],
+    "aliases": [
+      "Gemini Flash 3.6"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "files"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-07-21",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "gemini-3-7-flash",
+    "name": "Gemini 3.7 Flash",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Google",
+    "family": [
+      "Gemini",
+      "3.7",
+      "Flash"
+    ],
+    "aliases": [
+      "Gemini Flash 3.7"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "files"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-08-13",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "gemini-3-8-flash",
+    "name": "Gemini 3.8 Flash",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Google",
+    "family": [
+      "Gemini",
+      "3.8",
+      "Flash"
+    ],
+    "aliases": [
+      "Gemini Flash 3.8"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "files"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-09-02",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "gemini-4-argon",
+    "name": "Gemini 4 Argon",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Google",
+    "family": [
+      "Gemini",
+      "4",
+      "Argon"
+    ],
+    "aliases": [
+      "Gemini Argon"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "files"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-09-30",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "gemini-4-carbon",
+    "name": "Gemini 4 Carbon",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Google",
+    "family": [
+      "Gemini",
+      "4",
+      "Carbon"
+    ],
+    "aliases": [
+      "Gemini Carbon"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "files"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-10-28",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "gemini-4-hydrogen",
+    "name": "Gemini 4 Hydrogen",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Google",
+    "family": [
+      "Gemini",
+      "4",
+      "Hydrogen"
+    ],
+    "aliases": [
+      "Gemini Hydrogen"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "files"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-11-12",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "gemini-4-neon",
+    "name": "Gemini 4 Neon",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Google",
+    "family": [
+      "Gemini",
+      "4",
+      "Neon"
+    ],
+    "aliases": [
+      "Gemini Neon"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "files"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-11-18",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "grok-3-mini",
+    "name": "Grok 3 Mini",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "xAI",
+    "family": [
+      "Grok",
+      "3",
+      "mini"
+    ],
+    "aliases": [
+      "Grok3 Mini",
+      "Grok 3 mini"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "mathematics",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-02-17",
+    "reasoningSupport": "optional",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false
+      }
+    }
+  },
+  {
+    "id": "grok-4",
+    "name": "Grok 4",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "xAI",
+    "family": [
+      "Grok",
+      "4"
+    ],
+    "aliases": [
+      "Grok4"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "research",
+      "mathematics",
+      "tool-use"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-07-09",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 256000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "grok-code-fast-1",
+    "name": "Grok Code Fast 1",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "xAI",
+    "family": [
+      "Grok",
+      "Code",
+      "Fast",
+      "1"
+    ],
+    "aliases": [
+      "Grok Code Fast",
+      "grok-code-fast"
+    ],
+    "categories": [
+      "language-model",
+      "coding",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "software-engineering",
+      "tool-use"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-08-28",
+    "reasoningSupport": "native",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false
+      }
+    }
+  },
+  {
+    "id": "grok-4-fast",
+    "name": "Grok 4 Fast",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "xAI",
+    "family": [
+      "Grok",
+      "4",
+      "Fast"
+    ],
+    "aliases": [
+      "Grok4 Fast"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "search",
+      "tool-use"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-09-19",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 2000000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "grok-4-1",
+    "name": "Grok 4.1",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "xAI",
+    "family": [
+      "Grok",
+      "4.1"
+    ],
+    "aliases": [
+      "Grok 4-1",
+      "Grok4.1"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "creative-writing"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-11-17",
+    "reasoningSupport": "optional",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": false
+      }
+    }
+  },
+  {
+    "id": "grok-4-1-fast",
+    "name": "Grok 4.1 Fast",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "xAI",
+    "family": [
+      "Grok",
+      "4.1",
+      "Fast"
+    ],
+    "aliases": [
+      "Grok 4-1 Fast"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "tool-use",
+      "search"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2025-11-19",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 2000000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false
+      }
+    }
+  },
+  {
+    "id": "grok-4-20",
+    "name": "Grok 4.20",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "xAI",
+    "family": [
+      "Grok",
+      "4.20"
+    ],
+    "aliases": [
+      "Grok 4-20",
+      "Grok 4.2"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "research",
+      "tool-use"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-02-17",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 1000000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "grok-4-3",
+    "name": "Grok 4.3",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "xAI",
+    "family": [
+      "Grok",
+      "4.3"
+    ],
+    "aliases": [
+      "Grok 4-3"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "tool-use"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-04-17",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 1000000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "grok-4-5",
+    "name": "Grok 4.5",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "xAI",
+    "family": [
+      "Grok",
+      "4.5"
+    ],
+    "aliases": [
+      "Grok 4-5"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "software-engineering",
+      "research",
+      "tool-use"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-07-08",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 500000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "grok-4-6",
+    "name": "Grok 4.6",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "xAI",
+    "family": [
+      "Grok",
+      "4.6"
+    ],
+    "aliases": [
+      "Grok 4-6"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "software-engineering",
+      "research",
+      "tool-use"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-08-12",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 500000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "grok-4-7",
+    "name": "Grok 4.7",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "xAI",
+    "family": [
+      "Grok",
+      "4.7"
+    ],
+    "aliases": [
+      "Grok 4-7"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "software-engineering",
+      "research",
+      "tool-use"
+    ],
+    "weightAvailability": "closed",
+    "country": "United States",
+    "releaseDate": "2026-09-21",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 500000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true
+      }
+    }
+  },
+  {
+    "id": "qwen2-5-vl-72b-instruct",
+    "name": "Qwen2.5-VL 72B Instruct",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "2.5",
+      "VL",
+      "72B"
+    ],
+    "aliases": [
+      "Qwen2.5-VL 72B",
+      "Qwen 2.5 VL 72B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "vision",
+      "document-understanding",
+      "tool-use"
+    ],
+    "weightAvailability": "restricted",
+    "country": "China",
+    "releaseDate": "2025-01-26",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 128000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwq-32b",
+    "name": "QwQ-32B",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "QwQ",
+      "32B"
+    ],
+    "aliases": [
+      "QwQ 32B",
+      "Qwen QwQ"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2025-03-05",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 131072,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen2-5-omni-7b",
+    "name": "Qwen2.5-Omni 7B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "2.5",
+      "Omni",
+      "7B"
+    ],
+    "aliases": [
+      "Qwen2.5 Omni",
+      "Qwen 2.5 Omni 7B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "vision"
+    ],
+    "weightAvailability": "restricted",
+    "country": "China",
+    "releaseDate": "2025-03-26",
+    "reasoningSupport": "no",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-235b-a22b",
+    "name": "Qwen3 235B-A22B",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3",
+      "235B",
+      "A22B"
+    ],
+    "aliases": [
+      "Qwen3-235B-A22B",
+      "Qwen 3 235B"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning",
+      "coding",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2025-04-29",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 32768,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-coder-480b-a35b",
+    "name": "Qwen3-Coder 480B-A35B",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3",
+      "Coder",
+      "480B",
+      "A35B"
+    ],
+    "aliases": [
+      "Qwen3-Coder",
+      "Qwen3 Coder 480B"
+    ],
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "software-engineering",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2025-07-22",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-coder-30b-a3b",
+    "name": "Qwen3-Coder 30B-A3B",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3",
+      "Coder",
+      "30B",
+      "A3B"
+    ],
+    "aliases": [
+      "Qwen3 Coder 30B"
+    ],
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "software-engineering",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2025-07-31",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-max",
+    "name": "Qwen3-Max",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3",
+      "Max"
+    ],
+    "aliases": [
+      "Qwen3 Max",
+      "Qwen 3 Max"
+    ],
+    "categories": [
+      "language-model",
+      "coding",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "tool-use"
+    ],
+    "weightAvailability": "closed",
+    "country": "China",
+    "releaseDate": "2025-09-05",
+    "reasoningSupport": "no",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-next-80b-a3b",
+    "name": "Qwen3-Next 80B-A3B",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3",
+      "Next",
+      "80B",
+      "A3B"
+    ],
+    "aliases": [
+      "Qwen3 Next",
+      "Qwen3-Next"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2025-09-10",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-omni-30b-a3b",
+    "name": "Qwen3-Omni 30B-A3B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3",
+      "Omni",
+      "30B",
+      "A3B"
+    ],
+    "aliases": [
+      "Qwen3 Omni",
+      "Qwen3-Omni"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2025-09-22",
+    "reasoningSupport": "optional",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-vl-235b-a22b",
+    "name": "Qwen3-VL 235B-A22B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3",
+      "VL",
+      "235B",
+      "A22B"
+    ],
+    "aliases": [
+      "Qwen3 VL",
+      "Qwen3-VL"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "vision",
+      "document-understanding",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2025-09-23",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-max-thinking",
+    "name": "Qwen3-Max-Thinking",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3",
+      "Max",
+      "Thinking"
+    ],
+    "aliases": [
+      "Qwen3 Max Thinking"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "tool-use",
+      "research"
+    ],
+    "weightAvailability": "closed",
+    "country": "China",
+    "releaseDate": "2026-01-26",
+    "reasoningSupport": "native",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-coder-next",
+    "name": "Qwen3-Coder-Next",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3",
+      "Coder",
+      "Next"
+    ],
+    "aliases": [
+      "Qwen3 Coder Next"
+    ],
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "software-engineering",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2026-01-30",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-5-397b-a17b",
+    "name": "Qwen3.5 397B-A17B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.5",
+      "397B",
+      "A17B"
+    ],
+    "aliases": [
+      "Qwen3.5",
+      "Qwen 3.5",
+      "Qwen3.5-397B-A17B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "multilingual",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2026-02-16",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-5-plus",
+    "name": "Qwen3.5-Plus",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.5",
+      "Plus"
+    ],
+    "aliases": [
+      "Qwen3.5 Plus"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "multilingual",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "closed",
+    "country": "China",
+    "releaseDate": "2026-02-16",
+    "reasoningSupport": "optional",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-5-122b-a10b",
+    "name": "Qwen3.5 122B-A10B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.5",
+      "122B",
+      "A10B"
+    ],
+    "aliases": [
+      "Qwen3.5-122B-A10B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2026-02-24",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-5-27b",
+    "name": "Qwen3.5 27B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.5",
+      "27B"
+    ],
+    "aliases": [
+      "Qwen3.5-27B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2026-02-24",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-5-35b-a3b",
+    "name": "Qwen3.5 35B-A3B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.5",
+      "35B",
+      "A3B"
+    ],
+    "aliases": [
+      "Qwen3.5-35B-A3B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2026-02-24",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-5-9b",
+    "name": "Qwen3.5 9B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.5",
+      "9B"
+    ],
+    "aliases": [
+      "Qwen3.5-9B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2026-02-27",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-6-plus",
+    "name": "Qwen3.6-Plus",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.6",
+      "Plus"
+    ],
+    "aliases": [
+      "Qwen3.6 Plus"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use",
+      "software-engineering"
+    ],
+    "weightAvailability": "closed",
+    "country": "China",
+    "releaseDate": "2026-04-02",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 1000000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-6-35b-a3b",
+    "name": "Qwen3.6 35B-A3B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.6",
+      "35B",
+      "A3B"
+    ],
+    "aliases": [
+      "Qwen3.6-35B-A3B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2026-04-15",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-6-27b",
+    "name": "Qwen3.6 27B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.6",
+      "27B"
+    ],
+    "aliases": [
+      "Qwen3.6-27B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2026-04-21",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-7-max",
+    "name": "Qwen3.7-Max",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.7",
+      "Max"
+    ],
+    "aliases": [
+      "Qwen3.7 Max"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "tool-use",
+      "software-engineering"
+    ],
+    "weightAvailability": "closed",
+    "country": "China",
+    "releaseDate": "2026-05-20",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 1000000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-7-plus",
+    "name": "Qwen3.7-Plus",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.7",
+      "Plus"
+    ],
+    "aliases": [
+      "Qwen3.7 Plus"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "closed",
+    "country": "China",
+    "releaseDate": "2026-05-26",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 1000000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-8-max",
+    "name": "Qwen3.8-Max",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.8",
+      "Max"
+    ],
+    "aliases": [
+      "Qwen3.8 Max"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use",
+      "software-engineering"
+    ],
+    "weightAvailability": "closed",
+    "country": "China",
+    "releaseDate": "2026-08-03",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 1000000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-8-27b",
+    "name": "Qwen3.8 27B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.8",
+      "27B"
+    ],
+    "aliases": [
+      "Qwen3.8-27B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2026-08-05",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-8-2-4t-a95b",
+    "name": "Qwen3.8 2.4T-A95B",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.8",
+      "2.4T",
+      "A95B"
+    ],
+    "aliases": [
+      "Qwen3.8-2.4T-A95B"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "tool-use"
+    ],
+    "weightAvailability": "restricted",
+    "country": "China",
+    "releaseDate": "2026-08-08",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-8-flash-next",
+    "name": "Qwen3.8-Flash-Next",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "3.8",
+      "Flash",
+      "Next"
+    ],
+    "aliases": [
+      "Qwen3.8 Flash Next"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "restricted",
+    "country": "China",
+    "releaseDate": "2026-08-24",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen4-max",
+    "name": "Qwen4-Max",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "4",
+      "Max"
+    ],
+    "aliases": [
+      "Qwen 4 Max",
+      "Qwen4 Max"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use",
+      "software-engineering"
+    ],
+    "weightAvailability": "closed",
+    "country": "China",
+    "releaseDate": "2026-11-16",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 1000000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen4-35b-a3b",
+    "name": "Qwen4 35B-A3B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba",
+    "family": [
+      "Qwen",
+      "4",
+      "35B",
+      "A3B"
+    ],
+    "aliases": [
+      "Qwen4-35B-A3B",
+      "Qwen4"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "mathematics",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2026-12-04",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "kimi-vl-a3b-instruct",
+    "name": "Kimi-VL-A3B-Instruct",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Moonshot AI",
+    "family": [
+      "Kimi",
+      "VL"
+    ],
+    "aliases": [
+      "Kimi-VL",
+      "Kimi VL",
+      "Kimi-VL-A3B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "vision",
+      "document-understanding",
+      "general"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2025-04-10",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 131072,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "kimi-dev-72b",
+    "name": "Kimi-Dev-72B",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Moonshot AI",
+    "family": [
+      "Kimi",
+      "Dev"
+    ],
+    "aliases": [
+      "Kimi Dev",
+      "Kimi-Dev"
+    ],
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "software-engineering"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2025-06-16",
+    "reasoningSupport": "no",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "kimi-linear-48b-a3b-instruct",
+    "name": "Kimi Linear 48B A3B",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Moonshot AI",
+    "family": [
+      "Kimi",
+      "Linear"
+    ],
+    "aliases": [
+      "Kimi Linear",
+      "Kimi-Linear-48B-A3B-Instruct"
+    ],
+    "categories": [
+      "language-model"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "research"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2025-10-30",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "kimi-k3-1-pro",
+    "name": "Kimi K3.1 Pro",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Moonshot AI",
+    "family": [
+      "Kimi",
+      "K3.1",
+      "Pro"
+    ],
+    "aliases": [
+      "Kimi K3.1",
+      "K3.1 Pro",
+      "Kimi-K3.1-Pro",
+      "K3.1"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "research",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "restricted",
+    "country": "China",
+    "releaseDate": "2026-10-23",
+    "reasoningSupport": "native",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mamba-codestral-7b",
+    "name": "Mamba Codestral 7B",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "family": [
+      "Codestral",
+      "Mamba",
+      "7B"
+    ],
+    "aliases": [
+      "Codestral Mamba"
+    ],
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2024-07-16",
+    "reasoningSupport": "no",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mathstral-7b",
+    "name": "Mathstral 7B",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "family": [
+      "Mathstral",
+      "7B"
+    ],
+    "aliases": [
+      "Mathstral"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "mathematics",
+      "research"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2024-07-16",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 32768,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pixtral-12b",
+    "name": "Pixtral 12B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "family": [
+      "Pixtral",
+      "12B"
+    ],
+    "aliases": [
+      "Pixtral"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "vision"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2024-09-11",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 131072,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ministral-3b",
+    "name": "Ministral 3B",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "family": [
+      "Ministral",
+      "3B"
+    ],
+    "aliases": [
+      "Ministral 3B 24.10"
+    ],
+    "categories": [
+      "language-model"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "tool-use"
+    ],
+    "weightAvailability": "closed",
+    "country": "France",
+    "releaseDate": "2024-10-16",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 131072,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ministral-8b",
+    "name": "Ministral 8B",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "family": [
+      "Ministral",
+      "8B"
+    ],
+    "aliases": [
+      "Ministral 8B 24.10"
+    ],
+    "categories": [
+      "language-model"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "tool-use"
+    ],
+    "weightAvailability": "restricted",
+    "country": "France",
+    "releaseDate": "2024-10-16",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 131072,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pixtral-large",
+    "name": "Pixtral Large",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "family": [
+      "Pixtral",
+      "Large"
+    ],
+    "aliases": [
+      "Pixtral Large 24.11"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "vision",
+      "document-understanding"
+    ],
+    "weightAvailability": "restricted",
+    "country": "France",
+    "releaseDate": "2024-11-18",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 131072,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mistral-small-3",
+    "name": "Mistral Small 3",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "family": [
+      "Mistral",
+      "Small",
+      "3"
+    ],
+    "aliases": [
+      "Mistral Small 25.01"
+    ],
+    "categories": [
+      "language-model"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "question-answering"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2025-01-30",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 32768,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mistral-saba",
+    "name": "Mistral Saba",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "family": [
+      "Mistral",
+      "Saba"
+    ],
+    "aliases": [
+      "Saba"
+    ],
+    "categories": [
+      "language-model",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "translation"
+    ],
+    "weightAvailability": "closed",
+    "country": "France",
+    "releaseDate": "2025-02-17",
+    "reasoningSupport": "no",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "devstral-small",
+    "name": "Devstral Small",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "family": [
+      "Devstral",
+      "Small"
+    ],
+    "aliases": [
+      "Devstral Small 1.0"
+    ],
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "software-engineering",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2025-05-21",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 131072,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "magistral-medium",
+    "name": "Magistral Medium",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "family": [
+      "Magistral",
+      "Medium"
+    ],
+    "aliases": [
+      "Magistral Medium 1.0"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "mathematics",
+      "coding"
+    ],
+    "weightAvailability": "closed",
+    "country": "France",
+    "releaseDate": "2025-06-10",
+    "reasoningSupport": "native",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "magistral-small",
+    "name": "Magistral Small",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "family": [
+      "Magistral",
+      "Small"
+    ],
+    "aliases": [
+      "Magistral Small 1.0"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "mathematics",
+      "coding"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2025-06-10",
+    "reasoningSupport": "native",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mistral-small-3-2",
+    "name": "Mistral Small 3.2",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "family": [
+      "Mistral",
+      "Small",
+      "3.2"
+    ],
+    "aliases": [
+      "Mistral Small 3 2"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2025-06-20",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 131072,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "devstral-medium",
+    "name": "Devstral Medium",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "family": [
+      "Devstral",
+      "Medium"
+    ],
+    "aliases": [
+      "Devstral Medium 1.0"
+    ],
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "software-engineering",
+      "tool-use"
+    ],
+    "weightAvailability": "closed",
+    "country": "France",
+    "releaseDate": "2025-07-10",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 128000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "voxtral-mini",
+    "name": "Voxtral Mini",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "family": [
+      "Voxtral",
+      "Mini"
+    ],
+    "aliases": [
+      "Voxtral Mini 3B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text",
+      "audio"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "summarization",
+      "question-answering",
+      "translation"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2025-07-15",
+    "reasoningSupport": "no",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "voxtral-small",
+    "name": "Voxtral Small",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "family": [
+      "Voxtral",
+      "Small"
+    ],
+    "aliases": [
+      "Voxtral Small 24B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text",
+      "audio"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "summarization",
+      "question-answering",
+      "translation"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2025-07-15",
+    "reasoningSupport": "no",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "codestral-25-08",
+    "name": "Codestral 25.08",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "family": [
+      "Codestral",
+      "25.08"
+    ],
+    "aliases": [
+      "Codestral 2508"
+    ],
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "software-engineering"
+    ],
+    "weightAvailability": "closed",
+    "country": "France",
+    "releaseDate": "2025-07-30",
+    "reasoningSupport": "no",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mistral-medium-3-1",
+    "name": "Mistral Medium 3.1",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "family": [
+      "Mistral",
+      "Medium",
+      "3.1"
+    ],
+    "aliases": [
+      "Mistral Medium 3 1"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "closed",
+    "country": "France",
+    "releaseDate": "2025-08-12",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 128000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ministral-3-14b",
+    "name": "Ministral 3 14B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "family": [
+      "Ministral",
+      "3",
+      "14B"
+    ],
+    "aliases": [
+      "Ministral 14B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2025-12-02",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ministral-3-3b",
+    "name": "Ministral 3 3B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "family": [
+      "Ministral",
+      "3",
+      "3B"
+    ],
+    "aliases": [
+      "Ministral 3B 3"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "vision"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2025-12-02",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ministral-3-8b",
+    "name": "Ministral 3 8B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "family": [
+      "Ministral",
+      "3",
+      "8B"
+    ],
+    "aliases": [
+      "Ministral 8B 3"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2025-12-02",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mistral-large-3",
+    "name": "Mistral Large 3",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Mistral AI",
+    "family": [
+      "Mistral",
+      "Large",
+      "3"
+    ],
+    "aliases": [
+      "Mistral Large 3 0"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2025-12-02",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "devstral-2",
+    "name": "Devstral 2",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "family": [
+      "Devstral",
+      "2"
+    ],
+    "aliases": [
+      "Devstral 2 0"
+    ],
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "software-engineering",
+      "tool-use"
+    ],
+    "weightAvailability": "restricted",
+    "country": "France",
+    "releaseDate": "2025-12-09",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "devstral-small-2",
+    "name": "Devstral Small 2",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "family": [
+      "Devstral",
+      "Small",
+      "2"
+    ],
+    "aliases": [
+      "Devstral Small 2 0"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "software-engineering",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2025-12-09",
+    "reasoningSupport": "no",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mistral-small-creative",
+    "name": "Mistral Small Creative",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "family": [
+      "Mistral",
+      "Small",
+      "Creative"
+    ],
+    "aliases": [
+      "Mistral Creative"
+    ],
+    "categories": [
+      "language-model"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "creative-writing",
+      "general"
+    ],
+    "weightAvailability": "closed",
+    "country": "France",
+    "releaseDate": "2025-12-16",
+    "reasoningSupport": "no",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "leanstral",
+    "name": "Leanstral",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "family": [
+      "Leanstral"
+    ],
+    "aliases": [
+      "Leanstral 1.0"
+    ],
+    "categories": [
+      "language-model",
+      "coding",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "mathematics",
+      "software-engineering"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2026-03-16",
+    "reasoningSupport": "native",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mistral-small-4",
+    "name": "Mistral Small 4",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Mistral AI",
+    "family": [
+      "Mistral",
+      "Small",
+      "4"
+    ],
+    "aliases": [
+      "Mistral Small 4 0"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2026-03-16",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mistral-medium-3-5",
+    "name": "Mistral Medium 3.5",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Mistral AI",
+    "family": [
+      "Mistral",
+      "Medium",
+      "3.5"
+    ],
+    "aliases": [
+      "Mistral Medium 3 5"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision",
+      "tool-use"
+    ],
+    "weightAvailability": "restricted",
+    "country": "France",
+    "releaseDate": "2026-04-28",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 262144,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "leanstral-1-5",
+    "name": "Leanstral 1.5",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Mistral AI",
+    "family": [
+      "Leanstral",
+      "1.5"
+    ],
+    "aliases": [
+      "Leanstral 1 5"
+    ],
+    "categories": [
+      "language-model",
+      "coding",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "mathematics",
+      "software-engineering"
+    ],
+    "weightAvailability": "open",
+    "country": "France",
+    "releaseDate": "2026-06-30",
+    "reasoningSupport": "native",
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mistral-large-4",
+    "name": "Mistral Large 4",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Mistral AI",
+    "family": [
+      "Mistral",
+      "Large",
+      "4"
+    ],
+    "aliases": [
+      "Le Chonk"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "coding",
+      "reasoning"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "coding",
+      "vision",
+      "tool-use",
+      "research"
+    ],
+    "weightAvailability": "restricted",
+    "country": "France",
+    "releaseDate": "2026-10-06",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 1048576,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "aya-expanse-8b",
+    "name": "Aya Expanse 8B",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Cohere",
+    "family": [
+      "Aya",
+      "Expanse",
+      "8B"
+    ],
+    "aliases": [
+      "Aya 8B"
+    ],
+    "categories": [
+      "language-model",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "creative-writing"
+    ],
+    "weightAvailability": "restricted",
+    "country": "Canada",
+    "releaseDate": "2024-10-24",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 8000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [
+          "english",
+          "french",
+          "spanish",
+          "italian",
+          "german",
+          "portuguese",
+          "japanese",
+          "korean",
+          "chinese",
+          "arabic",
+          "russian",
+          "polish",
+          "turkish",
+          "vietnamese",
+          "dutch",
+          "czech",
+          "indonesian",
+          "ukrainian",
+          "romanian",
+          "greek",
+          "hindi",
+          "hebrew",
+          "persian"
+        ],
+        "toolUse": null,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "command-r7b",
+    "name": "Command R7B",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Cohere",
+    "family": [
+      "Command",
+      "R7B"
+    ],
+    "aliases": [
+      "Cohere Command R7B",
+      "Command R 7B"
+    ],
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "search",
+      "tool-use"
+    ],
+    "weightAvailability": "restricted",
+    "country": "Canada",
+    "releaseDate": "2024-12-13",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 128000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [
+          "english",
+          "french",
+          "spanish",
+          "italian",
+          "german",
+          "portuguese",
+          "japanese",
+          "korean",
+          "chinese",
+          "arabic",
+          "russian",
+          "polish",
+          "turkish",
+          "vietnamese",
+          "dutch",
+          "czech",
+          "indonesian",
+          "ukrainian",
+          "romanian",
+          "greek",
+          "hindi",
+          "hebrew",
+          "persian"
+        ],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "aya-vision-32b",
+    "name": "Aya Vision 32B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Cohere",
+    "family": [
+      "Aya",
+      "Vision",
+      "32B"
+    ],
+    "aliases": [
+      "Aya Vision"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "vision",
+      "general"
+    ],
+    "weightAvailability": "restricted",
+    "country": "Canada",
+    "releaseDate": "2025-03-04",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 16000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [
+          "english",
+          "french",
+          "spanish",
+          "italian",
+          "german",
+          "portuguese",
+          "japanese",
+          "korean",
+          "chinese",
+          "arabic",
+          "russian",
+          "polish",
+          "turkish",
+          "vietnamese",
+          "dutch",
+          "czech",
+          "indonesian",
+          "ukrainian",
+          "romanian",
+          "greek",
+          "hindi",
+          "hebrew",
+          "persian"
+        ],
+        "toolUse": null,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "aya-vision-8b",
+    "name": "Aya Vision 8B",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Cohere",
+    "family": [
+      "Aya",
+      "Vision",
+      "8B"
+    ],
+    "aliases": [
+      "Aya Vision 8 B"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "vision",
+      "general"
+    ],
+    "weightAvailability": "restricted",
+    "country": "Canada",
+    "releaseDate": "2025-03-04",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 16000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [
+          "english",
+          "french",
+          "spanish",
+          "italian",
+          "german",
+          "portuguese",
+          "japanese",
+          "korean",
+          "chinese",
+          "arabic",
+          "russian",
+          "polish",
+          "turkish",
+          "vietnamese",
+          "dutch",
+          "czech",
+          "indonesian",
+          "ukrainian",
+          "romanian",
+          "greek",
+          "hindi",
+          "hebrew",
+          "persian"
+        ],
+        "toolUse": null,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "command-a-vision",
+    "name": "Command A Vision",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Cohere",
+    "family": [
+      "Command",
+      "A",
+      "Vision"
+    ],
+    "aliases": [
+      "Cohere Command A Vision"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "vision",
+      "document-understanding",
+      "general"
+    ],
+    "weightAvailability": "restricted",
+    "country": "Canada",
+    "releaseDate": "2025-07-31",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 128000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "command-a-reasoning",
+    "name": "Command A Reasoning",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Cohere",
+    "family": [
+      "Command",
+      "A",
+      "Reasoning"
+    ],
+    "aliases": [
+      "Cohere Command A Reasoning"
+    ],
+    "categories": [
+      "language-model",
+      "reasoning",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "research",
+      "tool-use"
+    ],
+    "weightAvailability": "restricted",
+    "country": "Canada",
+    "releaseDate": "2025-08-21",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 256000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [
+          "english",
+          "french",
+          "spanish",
+          "italian",
+          "german",
+          "portuguese",
+          "japanese",
+          "korean",
+          "chinese",
+          "arabic",
+          "russian",
+          "polish",
+          "turkish",
+          "vietnamese",
+          "dutch",
+          "czech",
+          "indonesian",
+          "ukrainian",
+          "romanian",
+          "greek",
+          "hindi",
+          "hebrew",
+          "persian"
+        ],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "command-a-translate",
+    "name": "Command A Translate",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Cohere",
+    "family": [
+      "Command",
+      "A",
+      "Translate"
+    ],
+    "aliases": [
+      "Cohere Command A Translate"
+    ],
+    "categories": [
+      "language-model",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "translation"
+    ],
+    "weightAvailability": "restricted",
+    "country": "Canada",
+    "releaseDate": "2025-08-28",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 8000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [
+          "english",
+          "french",
+          "spanish",
+          "italian",
+          "german",
+          "portuguese",
+          "japanese",
+          "korean",
+          "chinese",
+          "arabic",
+          "russian",
+          "polish",
+          "turkish",
+          "vietnamese",
+          "dutch",
+          "czech",
+          "indonesian",
+          "ukrainian",
+          "romanian",
+          "greek",
+          "hindi",
+          "hebrew",
+          "persian"
+        ],
+        "toolUse": null,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tiny-aya-global",
+    "name": "Tiny Aya Global",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Cohere",
+    "family": [
+      "Aya",
+      "Tiny",
+      "Global"
+    ],
+    "aliases": [
+      "Tiny Aya"
+    ],
+    "categories": [
+      "language-model",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "translation"
+    ],
+    "weightAvailability": "restricted",
+    "country": "Canada",
+    "releaseDate": "2026-02-17",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 8000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "command-a-plus",
+    "name": "Command A+",
+    "modelClass": "multimodal",
+    "entityType": "trained_model",
+    "minPool": 0,
+    "provider": "Cohere",
+    "family": [
+      "Command",
+      "A+"
+    ],
+    "aliases": [
+      "Cohere Command A+",
+      "Command A Plus"
+    ],
+    "categories": [
+      "language-model",
+      "multimodal",
+      "reasoning",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "general",
+      "vision",
+      "tool-use",
+      "translation",
+      "research"
+    ],
+    "weightAvailability": "open",
+    "country": "Canada",
+    "releaseDate": "2026-05-20",
+    "reasoningSupport": "optional",
+    "contextWindowTokens": 128000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": true,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "north-mini-code",
+    "name": "North Mini Code",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Cohere",
+    "family": [
+      "North",
+      "Mini",
+      "Code"
+    ],
+    "aliases": [
+      "Cohere North Mini Code"
+    ],
+    "categories": [
+      "language-model",
+      "coding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "coding",
+      "software-engineering",
+      "tool-use"
+    ],
+    "weightAvailability": "open",
+    "country": "Canada",
+    "releaseDate": "2026-06-09",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 256000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": true,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "north-small-translate",
+    "name": "North Small Translate",
+    "modelClass": "decoder_llm",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Cohere",
+    "family": [
+      "North",
+      "Small",
+      "Translate"
+    ],
+    "aliases": [
+      "North Small Translate 1.0"
+    ],
+    "categories": [
+      "language-model",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "useCases": [
+      "translation"
+    ],
+    "weightAvailability": "restricted",
+    "country": "Canada",
+    "releaseDate": "2026-09-10",
+    "reasoningSupport": "no",
+    "contextWindowTokens": 16000,
+    "categoryDetails": {
+      "language-model": {
+        "supportedLanguages": [],
+        "toolUse": null,
+        "multimodal": false,
+        "architecture": [
+          "generative-pre-trained-transformer",
+          "mixture-of-experts"
+        ]
+      }
+    }
+  },
+  {
+    "id": "qwen3-embedding-0-6b",
+    "name": "Qwen3-Embedding 0.6B",
+    "modelClass": "embedding",
+    "entityType": "trained_model",
+    "minPool": 1,
+    "provider": "Alibaba Cloud (Qwen)",
+    "family": [
+      "Qwen3",
+      "Embedding",
+      "0.6B"
+    ],
+    "aliases": [
+      "Qwen3-Embedding",
+      "Qwen/Qwen3-Embedding-0.6B"
+    ],
+    "categories": [
+      "nlp",
+      "embedding",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "embeddings"
+    ],
+    "useCases": [
+      "embeddings",
+      "retrieval",
+      "semantic-search",
+      "classification",
+      "clustering"
+    ],
+    "weightAvailability": "open",
+    "country": "China",
+    "releaseDate": "2025-06-05",
+    "contextWindowTokens": 32768,
+    "categoryDetails": {
+      "nlp": {
+        "nlpTasks": [
+          "embeddings",
+          "retrieval",
+          "classification"
+        ],
+        "supportedLanguages": [
+          "english",
+          "chinese"
+        ],
+        "architecture": [
+          "decoder-only"
+        ],
+        "trainingDatasets": [
+          "undisclosed"
+        ]
+      }
+    }
+  },
+  {
+    "id": "neobert",
+    "name": "NeoBERT",
+    "modelClass": "encoder",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Chandar Research Lab / Mila",
+    "family": [
+      "NeoBERT"
+    ],
+    "aliases": [
+      "Neo BERT",
+      "chandar-lab/NeoBERT"
+    ],
+    "categories": [
+      "nlp",
+      "embedding"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "embeddings"
+    ],
+    "useCases": [
+      "embeddings",
+      "text-classification",
+      "retrieval"
+    ],
+    "weightAvailability": "open",
+    "country": "Canada",
+    "releaseDate": "2025-02-28",
+    "contextWindowTokens": 4096,
+    "categoryDetails": {
+      "nlp": {
+        "nlpTasks": [
+          "embeddings",
+          "text-classification",
+          "retrieval"
+        ],
+        "supportedLanguages": [
+          "english"
+        ],
+        "architecture": [
+          "encoder"
+        ],
+        "trainingDatasets": [
+          "refinedweb"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mmbert-base",
+    "name": "mmBERT Base",
+    "modelClass": "encoder",
+    "entityType": "trained_model",
+    "minPool": 2,
+    "provider": "Johns Hopkins University",
+    "family": [
+      "mmBERT",
+      "Base"
+    ],
+    "aliases": [
+      "mmBERT",
+      "jhu-clsp/mmBERT-base"
+    ],
+    "categories": [
+      "nlp",
+      "multilingual"
+    ],
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "embeddings"
+    ],
+    "useCases": [
+      "text-classification",
+      "embeddings",
+      "multilingual-nlp",
+      "retrieval"
+    ],
+    "weightAvailability": "open",
+    "country": "United States",
+    "releaseDate": "2025",
+    "contextWindowTokens": 8192,
+    "categoryDetails": {
+      "nlp": {
+        "nlpTasks": [
+          "text-classification",
+          "embeddings",
+          "multilingual-nlp"
+        ],
+        "supportedLanguages": [
+          "english",
+          "chinese",
+          "spanish",
+          "french",
+          "german",
+          "japanese"
+        ],
+        "architecture": [
+          "encoder",
+          "modernbert"
+        ],
+        "trainingDatasets": [
+          "undisclosed"
+        ]
       }
     }
   }

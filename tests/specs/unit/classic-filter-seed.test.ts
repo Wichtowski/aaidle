@@ -5,7 +5,7 @@ import timeline from "../../../data/timeline.seed.json";
 
 describe("Classic filter seed", () => {
   it("keeps verified clues and dated Timeline entries synchronized", () => {
-    expect(new Set(filters.map((entry) => entry.id)).size).toBe(35);
+    expect(new Set(filters.map((entry) => entry.id)).size).toBe(40);
 
     for (const entry of filters) {
       expect(classic.find((model) => model.id === entry.id)).toMatchObject(entry);
