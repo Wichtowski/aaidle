@@ -1,3 +1,4 @@
+import { summarySchema, pageSchema } from "../validation/releases";
 import type { UserPermission } from "../auth/permissions";
 import type { PublicDailyChallengeDto } from "../domain/challenges/challenge-types";
 import type { ClassicComparison } from "../domain/guesses/comparison-types";
@@ -404,6 +405,27 @@ class ApiClient {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ tier: milestone.highestCelebratedTier, goatSeen: milestone.goatSeen }),
     }).then((payload) => dailyCompletionSchema.parse(payload));
+  }
+
+  releaseSummary() {
+    return this.request("/release-notes/summary", { cache: "no-store" }).then((data) =>
+      summarySchema.parse(data),
+    );
+  }
+  releases(category: string, cursor: number | null) {
+    const query = new URLSearchParams();
+    if (category) query.set("category", category);
+    if (cursor) query.set("cursor", String(cursor));
+    return this.request("/release-notes?" + query, { cache: "no-store" }).then((data) =>
+      pageSchema.parse(data),
+    );
+  }
+  readReleases(body: { eventIds: number[] } | { throughId: number }) {
+    return this.request<void>("/release-notes/read", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
   }
 
   currentUser() {

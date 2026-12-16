@@ -125,6 +125,7 @@ pnpm classic-merge-to-one
 ```
 
 The category files are the source of truth for Classic models; the merge command writes the canonical `data/classic.seed.json` file.
+The first successful seed after migration 0028 records a silent Classic baseline. Later seeds automatically publish additions, field changes, retirements and restorations at `/release-notes`. Keep model IDs stable across renames and file moves. Removing a model from the merged catalog makes it unavailable for play while preserving historical references.
 
 Timeline events are maintained separately in `data/timeline/events.seed.json`. Run `pnpm timeline-merge-to-one` after `pnpm classic-merge-to-one` to combine those events with the merged Classic catalog and regenerate `data/timeline.seed.json`.
 

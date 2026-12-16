@@ -4,6 +4,7 @@ pub mod assists;
 pub mod daily_completion;
 pub mod emoji;
 pub mod logo;
+pub mod releases;
 pub mod streaks;
 pub mod timeline;
 

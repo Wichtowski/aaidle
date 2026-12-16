@@ -3086,3 +3086,114 @@ async fn logo_gaussian_profile_is_consistent_across_http_game_guess_and_history(
     assert_eq!(value["progress"]["revealProfile"], "gaussian-blur");
     assert!(value["progress"].get("focalPoint").is_none());
 }
+
+#[tokio::test]
+async fn release_notes_page_filter_and_account_reads() {
+    let (app, pool) = test_app().await;
+    for n in 1..=22 {
+        sqlx::query("INSERT INTO catalog_change_events(run_id,model_id,model_name,change_type,field_name,previous_value_json,next_value_json,occurred_at) VALUES(?,'model-one','One','updated','contextWindowTokens','128','256',123)").bind(n.to_string()).execute(&pool).await.unwrap();
+        sqlx::query("INSERT INTO catalog_change_event_categories VALUES(?,'llm')")
+            .bind(n)
+            .execute(&pool)
+            .await
+            .unwrap();
+    }
+    let user = auth::register_with_password(
+        &pool,
+        "notes@example.test",
+        "correct horse battery staple",
+        current_millis(),
+    )
+    .await
+    .unwrap();
+    let session = auth::create_session(&pool, &user.id, current_millis())
+        .await
+        .unwrap();
+    let cookie = format!("aaidle_session={session}; aaidle_csrf={CSRF_TOKEN}");
+    let get = |suffix: &str| {
+        app.clone().oneshot(
+            Request::get(format!("/api/v1/release-notes{suffix}"))
+                .header("cookie", &cookie)
+                .body(Body::empty())
+                .unwrap(),
+        )
+    };
+    let page = response_json(get("?category=llm").await.unwrap()).await;
+    assert_eq!(page["nextCursor"], 3, "{page}");
+    assert_eq!(
+        page["events"][0],
+        serde_json::json!({"id":22,"runId":"22","modelId":"model-one","modelName":"One","changeType":"updated","fieldName":"contextWindowTokens","previousValue":128,"nextValue":256,"occurredAt":123,"categories":["llm"],"isRead":false})
+    );
+    assert_eq!(
+        response_json(get("?cursor=3").await.unwrap()).await["events"]
+            .as_array()
+            .unwrap()
+            .len(),
+        2
+    );
+    assert_eq!(
+        response_json(get("?category=cv").await.unwrap()).await["events"],
+        serde_json::json!([])
+    );
+    for invalid in ["?category=hardcore", "?cursor=0", "?cursor=x"] {
+        assert_eq!(
+            get(invalid).await.unwrap().status(),
+            StatusCode::BAD_REQUEST
+        );
+    }
+    let post = |body: &'static str, csrf: &str| {
+        app.clone().oneshot(
+            Request::post("/api/v1/release-notes/read")
+                .header("origin", "http://localhost:3000")
+                .header("cookie", &cookie)
+                .header(CSRF_HEADER, csrf)
+                .header("content-type", "application/json")
+                .body(Body::from(body))
+                .unwrap(),
+        )
+    };
+    assert_eq!(
+        post("{}", "bad").await.unwrap().status(),
+        StatusCode::FORBIDDEN
+    );
+    for invalid in [
+        r#"{"eventIds":[]}"#,
+        r#"{"eventIds":[0]}"#,
+        r#"{"throughId":1,"eventIds":[1]}"#,
+        r#"{"throughId":0}"#,
+        "{}",
+    ] {
+        assert_eq!(
+            post(invalid, CSRF_TOKEN).await.unwrap().status(),
+            StatusCode::BAD_REQUEST
+        );
+    }
+    for _ in 0..2 {
+        assert_eq!(
+            post(r#"{"eventIds":[22,22,999]}"#, CSRF_TOKEN)
+                .await
+                .unwrap()
+                .status(),
+            StatusCode::NO_CONTENT
+        );
+    }
+    assert_eq!(
+        response_json(get("/summary").await.unwrap()).await,
+        serde_json::json!({"unreadCount":21,"latestId":22})
+    );
+    assert_eq!(
+        response_json(get("").await.unwrap()).await["events"][0]["isRead"],
+        true
+    );
+    assert_eq!(
+        post(r#"{"throughId":22}"#, CSRF_TOKEN)
+            .await
+            .unwrap()
+            .status(),
+        StatusCode::NO_CONTENT
+    );
+    assert_eq!(
+        response_json(get("/summary").await.unwrap()).await["unreadCount"],
+        0
+    );
+}

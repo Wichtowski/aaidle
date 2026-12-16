@@ -50,12 +50,16 @@ mod history;
 mod issues;
 mod logo;
 mod progress;
+mod releases;
 mod streaks;
 mod timeline;
 
 pub fn router(state: AppState) -> Router {
     let request_id = HeaderName::from_static("x-request-id");
     Router::new()
+        .route("/release-notes", get(releases::list))
+        .route("/release-notes/summary", get(releases::summary))
+        .route("/release-notes/read", post(releases::read))
         .route("/health", get(health))
         .route("/health/ready", get(ready))
         .route("/auth/register", post(auth::register))

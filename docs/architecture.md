@@ -33,7 +33,7 @@ Logo source images live in `public/logo-visual/` and shared `public/common/` and
 | Rust routes              | `backend/src/api/v1/`                                                 | Versioned HTTP handlers for games, auth, progress, admin, and issues        |
 | Rust domain logic        | `backend/src/domain/`                                                 | Selection, comparison, trajectory, timeline, visual clues, and streak rules |
 | Persistence              | `backend/src/db.rs`, `backend/src/repository/`, `backend/migrations/` | SQLite pool, migrations, queries, and repositories                          |
-| Seed data                | `data/`, `backend/src/bin/seed.rs`                                    | Canonical model and game catalogs                                           |
+| Seed data                | `data/`, `backend/src/bin/seed/main.rs`                                    | Canonical model and game catalogs                                           |
 | Tests                    | `tests/`, `backend/tests/`                                            | Browser, API, unit, accessibility, and performance coverage                 |
 
 ## Runtime boundaries
@@ -139,3 +139,9 @@ Prefer focused changes. Do not rewrite unrelated dirty worktree changes, generat
 - [Root README](../README.md) — setup, checks, deployment, accounts, and catalog workflows.
 - [Backend operations](backend/operations.md) — Rust setup, configuration, SQLite, Docker, backups, and profiling.
 - [API v1 contract](backend/api-v1.md) — route and security behavior.
+
+## Classic catalog history
+
+The seed executable compares normalized Classic models with the last successful snapshots inside the same SQLite transaction as catalog writes. The first run establishes a silent baseline. Subsequent runs append field changes and preserve missing models as unavailable until restored. Family order is meaningful. Category, alias, modality, use case and category-detail lists are treated as sets. The source filename and verification metadata do not affect history.
+
+The release notes page groups immutable events by local day, seed run and model. The navbar counts individual unread events. Guest reads use versioned browser storage and merge into account reads after sign-in. Event IDs are sequential and append-only. Preserve the history and snapshots together when restoring the application database.
