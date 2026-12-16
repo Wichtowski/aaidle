@@ -163,6 +163,7 @@ async fn seed_data(
         .execute(&mut *transaction)
         .await?;
     }
+    aidle_api::repository::releases::record(&mut transaction, models_json, now).await?;
     transaction.commit().await?;
     println!(
         "Seeded {} Classic models and {} Timeline items.",
@@ -253,6 +254,18 @@ async fn seed_model(
     .bind(now)
     .execute(&mut *connection)
     .await?;
+    for query in [
+        "DELETE FROM model_aliases WHERE model_id=?",
+        "DELETE FROM model_categories WHERE model_id=?",
+        "DELETE FROM model_input_modalities WHERE model_id=?",
+        "DELETE FROM model_output_modalities WHERE model_id=?",
+        "DELETE FROM model_use_cases WHERE model_id=?",
+    ] {
+        sqlx::query(query)
+            .bind(&model.id)
+            .execute(&mut *connection)
+            .await?;
+    }
     for alias in model.aliases.as_deref().unwrap_or_default() {
         let normalized = slug(alias);
         sqlx::query(

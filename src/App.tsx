@@ -21,6 +21,7 @@ const ProfilePage = lazy(() =>
 const AdminPage = lazy(() =>
   import("@app/pages/admin/AdminPage").then(({ AdminPage }) => ({ default: AdminPage })),
 );
+const ReleaseNotesPage = lazy(() => import("@app/pages/other/ReleaseNotesPage"));
 const CreditsPage = lazy(() =>
   import("@app/pages/other/CreditsPage").then(({ CreditsPage }) => ({ default: CreditsPage })),
 );
@@ -162,6 +163,7 @@ function Content() {
           <Route path="/admin" element={<AdminPage />} />
           <Route path="/privacy" element={<Navigate replace to="/privacy/v1" />} />
           <Route path="/privacy/v1" element={<PrivacyPage />} />
+          <Route path="/release-notes" element={<ReleaseNotesPage />} />
           <Route path="/credits" element={<CreditsPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>

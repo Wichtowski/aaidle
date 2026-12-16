@@ -46,6 +46,10 @@ async fn seed_pool() -> sqlx::SqlitePool {
         .execute(&pool)
         .await
         .expect("seed schema");
+    sqlx::raw_sql(include_str!("../../../migrations/0028_catalog_changes.sql"))
+        .execute(&pool)
+        .await
+        .unwrap();
     pool
 }
 
@@ -334,4 +338,59 @@ fn relationship_queries_accept_only_supported_combinations() {
     let error = relationship_queries("categories", "model_categories", "modality_id")
         .expect_err("mismatched columns must fail");
     assert!(matches!(error, AppError::Config(message) if message == "invalid seed relationship"));
+}
+
+#[tokio::test]
+async fn release_history_is_semantic_and_preserves_models() {
+    let pool = seed_pool().await;
+    let first =
+        r#"[{"id":"a","name":"A","family":["A"],"categories":["language-model","coding"]}]"#;
+    let moved = first.replace(
+        "\"language-model\",\"coding\"",
+        "\"coding\",\"language-model\"",
+    );
+    let changed = first
+        .replace("language-model", "computer-vision")
+        .replace("\"name\":\"A\"", "\"name\":\"B\"");
+    for source in [
+        first,
+        &moved,
+        &changed,
+        &changed,
+        "[]",
+        "[]",
+        &changed,
+        &format!(
+            "[{},{}]",
+            &changed[1..changed.len() - 1],
+            first[1..first.len() - 1].replace("\"a\"", "\"b\"")
+        ),
+    ] {
+        seed_data(pool.clone(), source, "[]", "[]").await.unwrap();
+    }
+    let kinds: Vec<String> =
+        sqlx::query_scalar("SELECT change_type FROM catalog_change_events ORDER BY id")
+            .fetch_all(&pool)
+            .await
+            .unwrap();
+    assert_eq!(
+        kinds,
+        ["updated", "updated", "retired", "restored", "added"]
+    );
+    assert_eq!(
+        sqlx::query_scalar::<_, i64>(
+            "SELECT count(*) FROM catalog_change_event_categories WHERE event_id=1"
+        )
+        .fetch_one(&pool)
+        .await
+        .unwrap(),
+        2
+    );
+    assert_eq!(
+        sqlx::query_scalar::<_, i64>("SELECT is_guessable FROM models WHERE id='a'")
+            .fetch_one(&pool)
+            .await
+            .unwrap(),
+        1
+    );
 }

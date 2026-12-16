@@ -346,3 +346,13 @@ The Rust service itself only exposes these v1 routes.
 | `/api/v1/games/classic/*`                              | `/api/v1/games/classic/{category}/{difficulty}` and scoped Classic challenge routes |
 | `/api/v1/games/classic/challenges/{challengeId}/stats` | `/api/v1/games/classic/challenges/{challengeId}/stats`                              |
 | legacy model catalog in game payloads                  | `/api/v1/models`                                                                    |
+
+## Classic release notes
+
+`GET /api/v1/release-notes` returns `events`, `nextCursor`, `latestId` and `unreadCount`. Omit `category` for all changes or supply one of the six focused Classic category IDs. Pass the previous positive `nextCursor` as `cursor` to continue. Invalid filters or cursors return 400. Each page contains up to 20 complete model groups, newest first. A null cursor ends the list.
+
+Events contain a positive integer `id`, `runId`, `modelId`, historical `modelName`, `changeType` (added, updated, retired or restored), `fieldName`, `previousValue`, `nextValue`, `occurredAt` (Unix milliseconds), `categories` and `isRead`. Only updates carry field names and values. Category details use dotted paths. Categories include both previous and current memberships. Group by run and model, then format dates in the player's time zone.
+
+`GET /api/v1/release-notes/summary` returns only `latestId` (zero before any changes) and `unreadCount`. Both counts are global across categories. Guests receive the total event count and apply their local reads. Signed-in responses include account reads.
+
+`POST /api/v1/release-notes/read` requires authentication and the usual origin and CSRF checks for browser sessions. Send either `{"eventIds":[1,2]}` (1–500 positive integers) or `{"throughId":42}` to mark all existing changes through that ID. Returns 204. Repeated and unknown IDs have no effect. Invalid payloads return 400, unauthenticated requests 401 and failed browser security checks 403.

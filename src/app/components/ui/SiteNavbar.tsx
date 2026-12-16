@@ -1,3 +1,4 @@
+import { ReleaseNotesBell } from "./ReleaseNotesBell";
 import { useId, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { canManageUsers } from "@lib/auth/permissions";
@@ -44,6 +45,7 @@ export function SiteNavbar({
         <Link aria-label="aAIdle home" className="brand" to="/">
           a<span>AI</span>dle
         </Link>
+        <ReleaseNotesBell />
         <button
           aria-controls={menuId}
           aria-expanded={menuOpen}

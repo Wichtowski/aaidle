@@ -6288,3 +6288,71 @@ body.hell-mode .completed--timeline {
   flex-wrap: wrap;
   gap: 0.5rem;
 }
+
+.release-bell {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  color: var(--ink);
+  text-decoration: none;
+  margin-left: auto;
+}
+.release-bell b {
+  position: absolute;
+  top: 0;
+  right: -4px;
+  padding: 3px 5px;
+  border-radius: 20px;
+  background: #b93e22;
+  color: white;
+  font-size: 11px;
+}
+.release-list {
+  max-width: 760px;
+  margin: 48px auto;
+  overflow-wrap: anywhere;
+}
+.release-list nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}
+.release-list :is(a, button) {
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  padding: 9px 14px;
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+.release-list :is(a[aria-current], a:hover, button:hover) {
+  background: var(--ink);
+  color: var(--paper);
+}
+.release-list h2 {
+  margin-top: 40px;
+  font-size: 18px;
+}
+.release-list article {
+  border-top: 1px solid var(--line);
+  padding: 20px 0;
+}
+.release-list :is(h3, p) {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+.release-list small {
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.release-list [data-unread] {
+  border-left: 3px solid var(--accent);
+  padding-left: 10px;
+}

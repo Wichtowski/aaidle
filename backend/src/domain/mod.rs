@@ -3,6 +3,7 @@ pub mod daily_completion;
 pub mod difficulty;
 pub mod emoji;
 pub mod logo;
+pub mod releases;
 pub mod selection;
 pub mod streak;
 pub mod timeline;
