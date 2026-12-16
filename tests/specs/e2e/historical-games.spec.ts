@@ -28,6 +28,18 @@ test("authenticated day arrows preserve routes, browser history and date boundar
   await expect(page).toHaveURL(/\/classic\/llm$/);
 });
 
+test("the eyebrow back arrow leaves the game instead of replaying past days", async ({ page }) => {
+  await mockGames(page);
+  await page.goto("/");
+  await page.goto("/classic/llm");
+  await page.getByRole("link", { name: "Previous daily game" }).click();
+  await page.getByRole("link", { name: "Previous daily game" }).click();
+  await page.getByRole("link", { name: "Next daily game" }).click();
+  await expect(page).toHaveURL(/\/classic\/llm\/20260929$/);
+  await page.getByRole("button", { name: "Go back" }).click();
+  await expect(page).toHaveURL(/\/$/);
+});
+
 test("history arrows keep the category's own route segment", async ({ page }) => {
   await mockGames(page);
   // Object Detection is the category whose route segment differs from its key

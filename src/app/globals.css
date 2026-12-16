@@ -6254,6 +6254,12 @@ body.hell-mode .completed--timeline {
   }
 }
 /* Progressive assistance shares the existing compact game controls. */
+.game-eyebrow {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 0.5em;
+}
 .game-date-navigation {
   display: inline-flex;
   align-items: center;
